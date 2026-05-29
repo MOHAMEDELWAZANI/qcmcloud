@@ -1,0 +1,3026 @@
+[
+  {
+    "id": 1,
+    "question": "Que fournit typiquement un service PaaS ?",
+    "options": [
+      "A. Machine virtuelle brute",
+      "B. Environnement d'exécution",
+      "C. Base de données managée",
+      "D. Disque physique dédié",
+      "E. Accès root permanent"
+    ],
+    "answer": "B. Environnement d'exécution; C. Base de données managée",
+    "category": "PaaS",
+    "difficulty": "medium",
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "question": "Parmi les éléments suivants, lesquels sont typiquement inclus dans une plateforme PaaS ?",
+    "options": [
+      "A. Serveur Web",
+      "B. Langage de programmation",
+      "C. Interface physique de stockage",
+      "D. Système d'exploitation",
+      "E. Commutateur réseau",
+      "F. Outil de build"
+    ],
+    "answer": "A. Serveur Web; B. Langage de programmation; D. Système d'exploitation; F. Outil de build",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "question": "Les principales caractéristiques des plateformes PaaS incluent :",
+    "options": [
+      "A. Multi-tenancy",
+      "B. Déploiement rapide",
+      "C. Facturation automatique",
+      "D. Contrôle total sur l’hyperviseur",
+      "E. Isolation matérielle stricte",
+      "F. Modèle de programmation supporté"
+    ],
+    "answer": "A. Multi-tenancy; B. Déploiement rapide; C. Facturation automatique; F. Modèle de programmation supporté",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "question": "Quelle(s) solution(s) est/sont considérée(s) comme PaaS ?",
+    "options": [
+      "A. Heroku",
+      "B. Docker",
+      "C. AWS Elastic Beanstalk",
+      "D. VMware vSphere",
+      "E. Google App Engine",
+      "F. Amazon EC2"
+    ],
+    "answer": "A. Heroku; C. AWS Elastic Beanstalk; E. Google App Engine",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "question": "Les plateformes micro-PaaS incluent :",
+    "options": [
+      "A. Flynn",
+      "B. Ceph",
+      "C. Deis",
+      "D. Dokku",
+      "E. Keystone",
+      "F. Puppet"
+    ],
+    "answer": "A. Flynn; C. Deis; D. Dokku",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "question": "Google App Engine permet :",
+    "options": [
+      "A. Hébergement sur les datacenters Google",
+      "B. Déploiement d’API REST uniquement",
+      "C. Écriture en Python",
+      "D. Administration via SSH root",
+      "E. Gestion des conteneurs manuellement",
+      "F. Intégration à l’IDE Eclipse uniquement"
+    ],
+    "answer": "A. Hébergement sur les datacenters Google; C. Écriture en Python",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "question": "Les services PaaS sont adaptés pour :",
+    "options": [
+      "A. Les applications métiers à développer rapidement",
+      "B. Le déploiement d’OS bare metal",
+      "C. Les microservices",
+      "D. Le stockage longue durée massif",
+      "E. Le prototypage d'applications web",
+      "F. Le calcul distribué GPU natif"
+    ],
+    "answer": "A. Les applications métiers à développer rapidement; C. Les microservices; E. Le prototypage d'applications web",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "question": "L'architecture d’OpenShift repose sur :",
+    "options": [
+      "A. Des nœuds Master",
+      "B. Des Workers sans pods",
+      "C. Des PODs hébergés sur des nodes",
+      "D. Une API de gestion centralisée",
+      "E. Un système basé sur Ceilometer",
+      "F. Des conteneurs managés"
+    ],
+    "answer": "A. Des nœuds Master; C. Des PODs hébergés sur des nodes; D. Une API de gestion centralisée; F. Des conteneurs managés",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "question": "Le modèle Source-To-Image (S2I) :",
+    "options": [
+      "A. Nécessite un Dockerfile",
+      "B. Pousse le code source dans OpenShift",
+      "C. Automatisé",
+      "D. Gère l’orchestration avec Heat",
+      "E. Nécessite Jenkins",
+      "F. Utilise s2i build"
+    ],
+    "answer": "B. Pousse le code source dans OpenShift; C. Automatisé; F. Utilise s2i build",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "question": "Dans OpenShift, les commandes suivantes sont valides :",
+    "options": [
+      "A. docker ps",
+      "B. docker exec",
+      "C. s2i build",
+      "D. docker orchestrate",
+      "E. s2i rebuild",
+      "F. docker snapshot"
+    ],
+    "answer": "A. docker ps; B. docker exec; C. s2i build; E. s2i rebuild",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "question": "Dans le cycle de vie d’une application PaaS :",
+    "options": [
+      "A. Le développeur gère le provisioning du réseau",
+      "B. Le code est souvent déployé via Git",
+      "C. La plateforme se charge du scaling",
+      "D. Le développeur installe manuellement l’OS",
+      "E. L’application peut être mise à jour sans downtime",
+      "F. Le modèle est purement stateless"
+    ],
+    "answer": "B. Le code est souvent déployé via Git; C. La plateforme se charge du scaling; E. L’application peut être mise à jour sans downtime",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "question": "L’environnement PaaS vise à :",
+    "options": [
+      "A. Faciliter le DevOps",
+      "B. Éviter l’usage de conteneurs",
+      "C. Réduire la complexité d’infrastructure",
+      "D. Donner un accès complet au BIOS",
+      "E. Encourager le déploiement continu"
+    ],
+    "answer": "A. Faciliter le DevOps; C. Réduire la complexité d’infrastructure; E. Encourager le déploiement continu",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "question": "Un service PaaS gère automatiquement :",
+    "options": [
+      "A. L’allocation mémoire entre applications",
+      "B. Les connexions SSH vers le serveur",
+      "C. Les mises à jour du runtime",
+      "D. Le code métier du client",
+      "E. Le routage réseau des requêtes",
+      "F. Le nommage DNS interne"
+    ],
+    "answer": "A. L’allocation mémoire entre applications; C. Les mises à jour du runtime; E. Le routage réseau des requêtes; F. Le nommage DNS interne",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "question": "Les contraintes d’un environnement PaaS peuvent inclure :",
+    "options": [
+      "A. Choix limité des langages",
+      "B. Accès root aux containers",
+      "C. Verrou propriétaire (vendor lock-in)",
+      "D. Difficulté de migration",
+      "E. Manque de scalabilité",
+      "F. Impossibilité d’intégration CI/CD"
+    ],
+    "answer": "A. Choix limité des langages; C. Verrou propriétaire (vendor lock-in); D. Difficulté de migration",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "question": "Quelle(s) fonctionnalité(s) avancée(s) est/sont propre(s) à OpenShift ?",
+    "options": [
+      "A. Support du modèle S2I",
+      "B. Déploiement sans Docker",
+      "C. Orchestration Kubernetes intégrée",
+      "D. Build automatique à partir d’un repo Git",
+      "E. Compression réseau native"
+    ],
+    "answer": "A. Support du modèle S2I; C. Orchestration Kubernetes intégrée; D. Build automatique à partir d’un repo Git",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "question": "Les applications PaaS peuvent être monitorées via :",
+    "options": [
+      "A. Intégration Prometheus",
+      "B. Console PaaS graphique",
+      "C. Journalisation centralisée",
+      "D. Accès root via SSH",
+      "E. Sondes personnalisées (probes)",
+      "F. OpenTelemetry"
+    ],
+    "answer": "A. Intégration Prometheus; B. Console PaaS graphique; C. Journalisation centralisée; E. Sondes personnalisées (probes)",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "question": "Le modèle PaaS est le mieux adapté pour :",
+    "options": [
+      "A. Projets agiles à livrer rapidement",
+      "B. Applications critiques nécessitant contrôle bas niveau",
+      "C. Prototypes évolutifs",
+      "D. Services REST microservices",
+      "E. Systèmes embarqués temps réel",
+      "F. APIs de services web"
+    ],
+    "answer": "A. Projets agiles à livrer rapidement; C. Prototypes évolutifs; D. Services REST microservices; F. APIs de services web",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "question": "Dans OpenShift :",
+    "options": [
+      "A. Chaque projet est isolé",
+      "B. Un utilisateur peut avoir plusieurs namespaces",
+      "C. Les pods sont créés sans service associé",
+      "D. Le réseau est entièrement public",
+      "E. Le service DNS est intégré"
+    ],
+    "answer": "A. Chaque projet est isolé; B. Un utilisateur peut avoir plusieurs namespaces; E. Le service DNS est intégré",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "question": "Quelles limitations peut-on rencontrer avec PaaS ?",
+    "options": [
+      "A. Configuration système restreinte",
+      "B. Pas de persistance possible",
+      "C. Nombre de connexions limité",
+      "D. Langages/frameworks imposés",
+      "E. Obligation de déployer via CLI",
+      "F. Accès à la mémoire physique refusé"
+    ],
+    "answer": "A. Configuration système restreinte; D. Langages/frameworks imposés; F. Accès à la mémoire physique refusé",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "question": "Le modèle S2I d’OpenShift :",
+    "options": [
+      "A. Compile le code source directement",
+      "B. Nécessite un builder image compatible",
+      "C. Requiert Helm",
+      "D. Supporte Java, Node.js, Python",
+      "E. Produit une image Docker utilisable",
+      "F. Importe l’image dans DockerHub"
+    ],
+    "answer": "A. Compile le code source directement; B. Nécessite un builder image compatible; D. Supporte Java, Node.js, Python; E. Produit une image Docker utilisable",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "question": "Quelles plateformes proposent un modèle PaaS ?",
+    "options": [
+      "A. Microsoft Azure App Services",
+      "B. Amazon Lightsail",
+      "C. Red Hat OpenShift",
+      "D. Google App Engine",
+      "E. Kubernetes natif",
+      "F. Azure VM Scale Sets"
+    ],
+    "answer": "A. Microsoft Azure App Services; C. Red Hat OpenShift; D. Google App Engine",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "question": "Une application déployée sur une plateforme PaaS :",
+    "options": [
+      "A. Est autoscalée selon la charge",
+      "B. Est limitée à un langage donné",
+      "C. Est déployée avec gestion de l'état désiré",
+      "D. Est exposée via une route ou URL automatique",
+      "E. Doit être manuellement routée"
+    ],
+    "answer": "A. Est autoscalée selon la charge; C. Est déployée avec gestion de l'état désiré; D. Est exposée via une route ou URL automatique",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "question": "Quels éléments sont exclus de la gestion PaaS ?",
+    "options": [
+      "A. Configuration du BIOS",
+      "B. Gestion des patchs système",
+      "C. Code métier",
+      "D. Déploiement automatisé",
+      "E. Choix du matériel"
+    ],
+    "answer": "A. Configuration du BIOS; C. Code métier; E. Choix du matériel",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "question": "Le CLI d’OpenShift permet :",
+    "options": [
+      "A. Création de projets",
+      "B. Visualisation des logs",
+      "C. Modification des images système",
+      "D. Déploiement de templates",
+      "E. Création de secrets",
+      "F. Intégration avec Docker CLI"
+    ],
+    "answer": "A. Création de projets; B. Visualisation des logs; D. Déploiement de templates; E. Création de secrets",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "question": "Quelles sont les responsabilités du fournisseur PaaS ?",
+    "options": [
+      "A. Provisionner l'infrastructure",
+      "B. Gérer les réseaux virtuels",
+      "C. Maintenir la sécurité du runtime",
+      "D. Mettre à jour le code client",
+      "E. Fournir une base de données managée"
+    ],
+    "answer": "A. Provisionner l'infrastructure; B. Gérer les réseaux virtuels; C. Maintenir la sécurité du runtime; E. Fournir une base de données managée",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "question": "Le déploiement d’une app en PaaS inclut :",
+    "options": [
+      "A. Le code source",
+      "B. La config (ConfigMap/Secrets)",
+      "C. La build pipeline",
+      "D. L’image ISO personnalisée",
+      "E. Le manifeste de déploiement"
+    ],
+    "answer": "A. Le code source; B. La config (ConfigMap/Secrets); C. La build pipeline; E. Le manifeste de déploiement",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "question": "Les avantages principaux du PaaS :",
+    "options": [
+      "A. Gain de temps pour les devs",
+      "B. Évolutivité automatique",
+      "C. Contrôle complet matériel",
+      "D. Meilleure intégration CI/CD",
+      "E. Portabilité intercloud",
+      "F. Configuration fine du noyau"
+    ],
+    "answer": "A. Gain de temps pour les devs; B. Évolutivité automatique; D. Meilleure intégration CI/CD; E. Portabilité intercloud",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "question": "Pour déployer avec s2i, il faut :",
+    "options": [
+      "A. Une image de base builder",
+      "B. Un répertoire Git",
+      "C. Un fichier .s2iignore",
+      "D. Un Dockerfile",
+      "E. L’outil s2i installé"
+    ],
+    "answer": "A. Une image de base builder; B. Un répertoire Git; E. L’outil s2i installé",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "question": "Les builders S2I :",
+    "options": [
+      "A. Sont basés sur des images Docker",
+      "B. Supportent plusieurs langages",
+      "C. Utilisent automatiquement Jenkins",
+      "D. Produisent une image déployable",
+      "E. Écrasent l’image originale"
+    ],
+    "answer": "A. Sont basés sur des images Docker; B. Supportent plusieurs langages; D. Produisent une image déployable",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "question": "En PaaS, un \"build\" peut être déclenché par :",
+    "options": [
+      "A. Un push Git",
+      "B. Une commande CLI",
+      "C. Une modification de variable d’env",
+      "D. Un redémarrage du pod",
+      "E. Un tag d’image"
+    ],
+    "answer": "A. Un push Git; B. Une commande CLI; E. Un tag d’image",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "question": "Le service DNS interne en PaaS :",
+    "options": [
+      "A. Est généré automatiquement",
+      "B. Fait partie du service réseau",
+      "C. Permet la découverte de services",
+      "D. Est basé sur Route 53",
+      "E. Permet le load balancing HTTP"
+    ],
+    "answer": "A. Est généré automatiquement; B. Fait partie du service réseau; C. Permet la découverte de services",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "question": "OpenShift permet :",
+    "options": [
+      "A. Accès via console web",
+      "B. Déploiement par pipeline Git",
+      "C. Isolation via namespace",
+      "D. Déploiement depuis DockerHub",
+      "E. Modification de l’OS hôte"
+    ],
+    "answer": "A. Accès via console web; B. Déploiement par pipeline Git; C. Isolation via namespace; D. Déploiement depuis DockerHub",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "question": "Les limitations du modèle S2I :",
+    "options": [
+      "A. Pas de support de langages compilés",
+      "B. Taille des images parfois élevée",
+      "C. Manque de souplesse dans les steps",
+      "D. Impossibilité d’utiliser Git",
+      "E. Ne supporte pas Python"
+    ],
+    "answer": "B. Taille des images parfois élevée; C. Manque de souplesse dans les steps",
+    "category": "PaaS",
+    "difficulty": "medium",
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "question": "En PaaS, une route permet :",
+    "options": [
+      "A. Exposition HTTP d’un service",
+      "B. Création d’un LoadBalancer externe",
+      "C. Attribution automatique d’un nom DNS",
+      "D. Routage conditionnel par nom d’hôte",
+      "E. L’envoi de requêtes TCP"
+    ],
+    "answer": "A. Exposition HTTP d’un service; C. Attribution automatique d’un nom DNS; D. Routage conditionnel par nom d’hôte",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "question": "Le support de langages dans OpenShift inclut :",
+    "options": [
+      "A. Java",
+      "B. Python",
+      "C. Go",
+      "D. PHP",
+      "E. Scala",
+      "F. Node.js"
+    ],
+    "answer": "A. Java; B. Python; D. PHP; F. Node.js",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "question": "Les secrets dans OpenShift sont utilisés pour :",
+    "options": [
+      "A. Stocker des mots de passe",
+      "B. Stocker des clés API",
+      "C. Chiffrer les logs",
+      "D. Monter des certificats dans des pods",
+      "E. Accéder au BIOS"
+    ],
+    "answer": "A. Stocker des mots de passe; B. Stocker des clés API; D. Monter des certificats dans des pods",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "question": "Dans OpenShift, un projet contient :",
+    "options": [
+      "A. Pods",
+      "B. Services",
+      "C. Routes",
+      "D. Volumes",
+      "E. DNS externes"
+    ],
+    "answer": "A. Pods; B. Services; C. Routes; D. Volumes",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "question": "Le déploiement en PaaS est :",
+    "options": [
+      "A. Continu",
+      "B. Basé sur des versions",
+      "C. Reproductible",
+      "D. Non contrôlable",
+      "E. Supporté par GitOps"
+    ],
+    "answer": "A. Continu; B. Basé sur des versions; C. Reproductible; E. Supporté par GitOps",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "question": "Quelle commande est spécifique à s2i ?",
+    "options": [
+      "A. s2i build",
+      "B. s2i test",
+      "C. s2i create",
+      "D. s2i push",
+      "E. s2i start"
+    ],
+    "answer": "A. s2i build; C. s2i create",
+    "category": "PaaS",
+    "difficulty": "medium",
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "question": "En cas d'échec d’un pod dans OpenShift :",
+    "options": [
+      "A. Il est redémarré automatiquement",
+      "B. Il est supprimé manuellement",
+      "C. Son état est journalisé",
+      "D. Il est migré vers un autre node",
+      "E. Il affiche une stacktrace dans la console web"
+    ],
+    "answer": "A. Il est redémarré automatiquement; C. Son état est journalisé; D. Il est migré vers un autre node",
+    "category": "PaaS",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "question": "Quelles sont les principales caractéristiques d’un conteneur ?",
+    "options": [
+      "A. Léger et rapide à lancer",
+      "B. S’exécute sur l’OS hôte via des namespaces",
+      "C. Nécessite un hyperviseur",
+      "D. Intègre un noyau Linux complet",
+      "E. Fournit un environnement isolé",
+      "F. Ne peut contenir qu’un seul processus"
+    ],
+    "answer": "A. Léger et rapide à lancer; B. S’exécute sur l’OS hôte via des namespaces; E. Fournit un environnement isolé",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "question": "Dans l’orchestration de conteneurs, quelles tâches sont automatisées ?",
+    "options": [
+      "A. Placement des conteneurs",
+      "B. Réplication et mise à l’échelle",
+      "C. Compilation des binaires",
+      "D. Gestion de la disponibilité",
+      "E. Déclassement automatique",
+      "F. Monitoring réseau uniquement"
+    ],
+    "answer": "A. Placement des conteneurs; B. Réplication et mise à l’échelle; D. Gestion de la disponibilité; E. Déclassement automatique",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "question": "Kubernetes permet :",
+    "options": [
+      "A. Déploiement automatisé de conteneurs",
+      "B. Mise à l’échelle horizontale",
+      "C. Redémarrage automatique des conteneurs en panne",
+      "D. Virtualisation matérielle",
+      "E. Gestion du réseau entre pods",
+      "F. Accès direct aux sockets hôtes"
+    ],
+    "answer": "A. Déploiement automatisé de conteneurs; B. Mise à l’échelle horizontale; C. Redémarrage automatique des conteneurs en panne; E. Gestion du réseau entre pods",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "question": "Dans Kubernetes, un pod est :",
+    "options": [
+      "A. Une unité de déploiement",
+      "B. Un script YAML",
+      "C. Un groupe de conteneurs partageant l’espace réseau et stockage",
+      "D. Déployé sur un Minion",
+      "E. Toujours isolé du réseau",
+      "F. Lié à un seul conteneur par définition"
+    ],
+    "answer": "A. Une unité de déploiement; C. Un groupe de conteneurs partageant l’espace réseau et stockage; D. Déployé sur un Minion",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "question": "Le maître Kubernetes (Master Node) gère :",
+    "options": [
+      "A. La planification des pods",
+      "B. L’état global du cluster",
+      "C. Les décisions de placement",
+      "D. La compilation des images",
+      "E. Les snapshots système",
+      "F. L’exposition des API Kubernetes"
+    ],
+    "answer": "A. La planification des pods; B. L’état global du cluster; C. Les décisions de placement; F. L’exposition des API Kubernetes",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "question": "Un fichier YAML dans Kubernetes permet de :",
+    "options": [
+      "A. Définir des objets Kubernetes (pods, services...)",
+      "B. Décrire l’état désiré d’une ressource",
+      "C. Compiler du code Go",
+      "D. Ajouter des plugins binaires",
+      "E. Être utilisé dans des commandes kubectl apply",
+      "F. Déclencher la réplication réseau"
+    ],
+    "answer": "A. Définir des objets Kubernetes (pods, services...); B. Décrire l’état désiré d’une ressource; E. Être utilisé dans des commandes kubectl apply",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "question": "Les avantages des conteneurs incluent :",
+    "options": [
+      "A. Rapidité de déploiement",
+      "B. Réduction de l’empreinte système",
+      "C. Portabilité sur différentes plateformes",
+      "D. Isolation complète matérielle",
+      "E. Meilleure densité que les VMs",
+      "F. Aucune dépendance système"
+    ],
+    "answer": "A. Rapidité de déploiement; B. Réduction de l’empreinte système; C. Portabilité sur différentes plateformes; E. Meilleure densité que les VMs",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "question": "Le composant kubelet :",
+    "options": [
+      "A. Gère les pods sur un nœud",
+      "B. Vérifie que les conteneurs sont en exécution",
+      "C. Est installé uniquement sur le Master",
+      "D. Interagit avec le container runtime",
+      "E. Supprime automatiquement les pods inactifs",
+      "F. Est un service d’équilibrage de charge"
+    ],
+    "answer": "A. Gère les pods sur un nœud; B. Vérifie que les conteneurs sont en exécution; D. Interagit avec le container runtime",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "question": "Dans Kubernetes, quels éléments sont utilisés pour l’isolation ?",
+    "options": [
+      "A. Namespaces Linux",
+      "B. Cgroups",
+      "C. Réseaux virtuels",
+      "D. Hyperviseurs",
+      "E. Volumes montés par pod",
+      "F. MAC address distinctes"
+    ],
+    "answer": "A. Namespaces Linux; B. Cgroups; C. Réseaux virtuels; E. Volumes montés par pod",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "question": "Le composant kube-proxy sert à :",
+    "options": [
+      "A. Gérer le routage réseau vers les pods",
+      "B. Faire du NAT local uniquement",
+      "C. Fournir l’abstraction de service réseau",
+      "D. Contrôler le stockage",
+      "E. Permettre la communication inter-nœuds",
+      "F. Gérer les clés SSH"
+    ],
+    "answer": "A. Gérer le routage réseau vers les pods; C. Fournir l’abstraction de service réseau; E. Permettre la communication inter-nœuds",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "question": "Une architecture Kubernetes peut inclure :",
+    "options": [
+      "A. Un nœud maître (control plane)",
+      "B. Plusieurs nœuds travailleurs (workers)",
+      "C. Une VM par pod",
+      "D. Un etcd distribué",
+      "E. Un container runtime par service",
+      "F. Des pods multi-conteneurs"
+    ],
+    "answer": "A. Un nœud maître (control plane); B. Plusieurs nœuds travailleurs (workers); D. Un etcd distribué; F. Des pods multi-conteneurs",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "question": "Le pod est dit \"éphémère\" car :",
+    "options": [
+      "A. Il peut être supprimé à tout moment",
+      "B. Il dure jusqu’au redémarrage",
+      "C. Il n’a pas de stockage persistant par défaut",
+      "D. Il ne conserve pas son adresse IP",
+      "E. Il est recréé lors du redéploiement",
+      "F. Il est unique dans le cluster"
+    ],
+    "answer": "A. Il peut être supprimé à tout moment; C. Il n’a pas de stockage persistant par défaut; E. Il est recréé lors du redéploiement",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "question": "Quels outils peuvent être utilisés avec Kubernetes ?",
+    "options": [
+      "A. Helm (gestion de packages)",
+      "B. kubectl",
+      "C. Docker / containerd",
+      "D. Ansible directement dans le cluster",
+      "E. Prometheus (monitoring)",
+      "F. Git uniquement"
+    ],
+    "answer": "A. Helm (gestion de packages); B. kubectl; C. Docker / containerd; E. Prometheus (monitoring)",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "question": "Les volumes dans un pod permettent :",
+    "options": [
+      "A. Le partage de données entre conteneurs du pod",
+      "B. La persistance des données",
+      "C. Le stockage en RAM uniquement",
+      "D. La connexion à un Persistent Volume externe",
+      "E. La réplication automatique",
+      "F. L’usage de secrets montés comme fichiers"
+    ],
+    "answer": "A. Le partage de données entre conteneurs du pod; B. La persistance des données; D. La connexion à un Persistent Volume externe; F. L’usage de secrets montés comme fichiers",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "question": "Quels champs sont obligatoires dans un fichier YAML de déploiement Kubernetes ?",
+    "options": [
+      "A. apiVersion",
+      "B. kind",
+      "C. groupVersion",
+      "D. metadata",
+      "E. spec",
+      "F. serviceAccount"
+    ],
+    "answer": "A. apiVersion; B. kind; D. metadata; E. spec",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "question": "Quels sont les objectifs principaux de l’orchestration ?",
+    "options": [
+      "A. Haute disponibilité",
+      "B. Mise à l’échelle automatique",
+      "C. Mise à jour du noyau",
+      "D. Tolerance aux pannes",
+      "E. Supervision de l’état",
+      "F. Compression réseau"
+    ],
+    "answer": "A. Haute disponibilité; B. Mise à l’échelle automatique; D. Tolerance aux pannes; E. Supervision de l’état",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 57,
+    "question": "Pour interagir avec Kubernetes, on utilise :",
+    "options": [
+      "A. L’API server",
+      "B. kubectl",
+      "C. FTP",
+      "D. Keystone",
+      "E. YAML manifestes",
+      "F. OpenStack Horizon"
+    ],
+    "answer": "A. L’API server; B. kubectl; E. YAML manifestes",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "question": "Quelle est la relation entre pod et conteneur ?",
+    "options": [
+      "A. Un pod peut contenir plusieurs conteneurs",
+      "B. Les conteneurs d’un pod partagent l’IP",
+      "C. Les conteneurs peuvent partager le volume",
+      "D. Chaque conteneur dans un pod peut être redémarré individuellement",
+      "E. Les pods sont optionnels",
+      "F. Chaque conteneur a son propre namespace réseau"
+    ],
+    "answer": "A. Un pod peut contenir plusieurs conteneurs; B. Les conteneurs d’un pod partagent l’IP; C. Les conteneurs peuvent partager le volume; D. Chaque conteneur dans un pod peut être redémarré individuellement",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "question": "Kubernetes se distingue des scripts shell car :",
+    "options": [
+      "A. Il fournit un état désiré",
+      "B. Il automatise le redémarrage",
+      "C. Il se compile en binaire",
+      "D. Il offre une gestion déclarative",
+      "E. Il fait de l’auto-réparation",
+      "F. Il remplace Bash"
+    ],
+    "answer": "A. Il fournit un état désiré; B. Il automatise le redémarrage; D. Il offre une gestion déclarative; E. Il fait de l’auto-réparation",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "question": "Les conteneurs orchestrés permettent :",
+    "options": [
+      "A. Portabilité inter-cloud",
+      "B. Isolation forte entre services",
+      "C. Réduction des coûts de déploiement",
+      "D. Maintenabilité améliorée",
+      "E. Virtualisation sans OS",
+      "F. Compilation directe en prod"
+    ],
+    "answer": "A. Portabilité inter-cloud; B. Isolation forte entre services; C. Réduction des coûts de déploiement; D. Maintenabilité améliorée",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "question": "Quels composants font partie du Control Plane Kubernetes ?",
+    "options": [
+      "A. kube-apiserver",
+      "B. kube-scheduler",
+      "C. kube-controller-manager",
+      "D. etcd",
+      "E. Docker daemon",
+      "F. Helm"
+    ],
+    "answer": "A. kube-apiserver; B. kube-scheduler; C. kube-controller-manager; D. etcd",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "question": "Quels aspects sont gérés automatiquement par Kubernetes ?",
+    "options": [
+      "A. Redémarrage de pods échoués",
+      "B. Ordonnancement des pods",
+      "C. Mise à l’échelle horizontale manuelle ou auto",
+      "D. Migration de conteneurs Docker vers OCI",
+      "E. Chiffrement disque",
+      "F. Résolution de noms via kube-dns/CoreDNS"
+    ],
+    "answer": "A. Redémarrage de pods échoués; B. Ordonnancement des pods; C. Mise à l’échelle horizontale manuelle ou auto; F. Résolution de noms via kube-dns/CoreDNS",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "question": "Les pods multiples sur un même nœud :",
+    "options": [
+      "A. Peuvent partager les ressources du nœud (CPU, mémoire)",
+      "B. Sont isolés via cgroups/namespaces",
+      "C. Ont tous la même IP",
+      "D. Peuvent interagir via services Kubernetes",
+      "E. Ne peuvent pas coexister",
+      "F. S’exécutent comme VMs indépendantes"
+    ],
+    "answer": "A. Peuvent partager les ressources du nœud (CPU, mémoire); B. Sont isolés via cgroups/namespaces; D. Peuvent interagir via services Kubernetes",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "question": "Kubernetes supporte quels types de services ?",
+    "options": [
+      "A. ClusterIP",
+      "B. NodePort",
+      "C. LoadBalancer",
+      "D. UDP exclusivement",
+      "E. ExternalName",
+      "F. DNSSEC"
+    ],
+    "answer": "A. ClusterIP; B. NodePort; C. LoadBalancer; E. ExternalName",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "question": "Qu’est-ce qu’un ReplicaSet dans Kubernetes ?",
+    "options": [
+      "A. Un volume répliqué",
+      "B. Un objet assurant un nombre constant de pods",
+      "C. Une VM avec plusieurs conteneurs",
+      "D. Un remplacement moderne de ReplicationController",
+      "E. Un concept d’OpenStack",
+      "F. Un alias de StatefulSet"
+    ],
+    "answer": "B. Un objet assurant un nombre constant de pods; D. Un remplacement moderne de ReplicationController",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "question": "Le processus de mise à jour d’un déploiement est assuré par :",
+    "options": [
+      "A. Helm uniquement",
+      "B. RollingUpdate (stratégie par défaut)",
+      "C. GlusterFS",
+      "D. Deployments + ReplicaSet",
+      "E. Stratégie declarative de remplacement progressif",
+      "F. Nova boot"
+    ],
+    "answer": "B. RollingUpdate (stratégie par défaut); D. Deployments + ReplicaSet; E. Stratégie declarative de remplacement progressif",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "question": "Quels objets sont des ressources Kubernetes natives ?",
+    "options": [
+      "A. Pod",
+      "B. Service",
+      "C. ConfigMap",
+      "D. GitRepo",
+      "E. PersistentVolumeClaim",
+      "F. ContainerGroup"
+    ],
+    "answer": "A. Pod; B. Service; C. ConfigMap; E. PersistentVolumeClaim",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "question": "L’utilisation de labels dans Kubernetes permet :",
+    "options": [
+      "A. De sélectionner des objets",
+      "B. De grouper des pods logiquement",
+      "C. De créer automatiquement des services",
+      "D. De filtrer dans des selectors",
+      "E. De configurer etcd",
+      "F. D’assurer la sécurité réseau"
+    ],
+    "answer": "A. De sélectionner des objets; B. De grouper des pods logiquement; D. De filtrer dans des selectors",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 69,
+    "question": "Le monitoring natif de Kubernetes repose notamment sur :",
+    "options": [
+      "A. cAdvisor",
+      "B. Keystone",
+      "C. Metrics-server",
+      "D. Glance",
+      "E. Prometheus (intégration courante)",
+      "F. Gtop"
+    ],
+    "answer": "A. cAdvisor; C. Metrics-server; E. Prometheus (intégration courante)",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 70,
+    "question": "Le scheduler Kubernetes prend en compte :",
+    "options": [
+      "A. Ressources disponibles par nœud",
+      "B. Affinité/anti-affinité",
+      "C. Limites imposées par l’OS hôte",
+      "D. Taints et tolerations",
+      "E. Stratégies personnalisées (extensions)",
+      "F. L’historique réseau"
+    ],
+    "answer": "A. Ressources disponibles par nœud; B. Affinité/anti-affinité; D. Taints et tolerations; E. Stratégies personnalisées (extensions)",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 71,
+    "question": "Un StatefulSet est utilisé lorsque :",
+    "options": [
+      "A. L’ordre de démarrage des pods est important",
+      "B. Chaque pod doit avoir un identifiant stable",
+      "C. Le stockage persistant est lié à l’identité du pod",
+      "D. On veut des conteneurs stateless",
+      "E. On déploie une base de données distribuée"
+    ],
+    "answer": "A. L’ordre de démarrage des pods est important; B. Chaque pod doit avoir un identifiant stable; C. Le stockage persistant est lié à l’identité du pod; E. On déploie une base de données distribuée",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 72,
+    "question": "Kubernetes est conçu pour être :",
+    "options": [
+      "A. Extensible via des opérateurs",
+      "B. Limité à des clusters de 10 nœuds",
+      "C. Interopérable avec plusieurs runtimes (CRI)",
+      "D. Incompatible avec Docker",
+      "E. Utilisable en cloud ou sur site (on-prem)",
+      "F. Dédié aux workloads Java uniquement"
+    ],
+    "answer": "A. Extensible via des opérateurs; C. Interopérable avec plusieurs runtimes (CRI); E. Utilisable en cloud ou sur site (on-prem)",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 73,
+    "question": "La sécurité dans Kubernetes peut être renforcée par :",
+    "options": [
+      "A. RBAC (Role Based Access Control)",
+      "B. Secrets montés dans les pods",
+      "C. Network Policies",
+      "D. Admission Controllers",
+      "E. Keystone Policies",
+      "F. NAT obligatoire"
+    ],
+    "answer": "A. RBAC (Role Based Access Control); B. Secrets montés dans les pods; C. Network Policies; D. Admission Controllers",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 74,
+    "question": "Quels formats peuvent être utilisés pour les manifests Kubernetes ?",
+    "options": [
+      "A. YAML",
+      "B. JSON",
+      "C. XML",
+      "D. Templates Helm (générant du YAML)",
+      "E. TOML",
+      "F. Python dict"
+    ],
+    "answer": "A. YAML; B. JSON; D. Templates Helm (générant du YAML)",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 75,
+    "question": "Pour exposer un service Kubernetes sur Internet :",
+    "options": [
+      "A. Type LoadBalancer est utilisé",
+      "B. Ingress peut être configuré",
+      "C. Glance DNS est requis",
+      "D. NodePort peut être utilisé en test",
+      "E. Un Ingress Controller est requis pour les règles HTTP"
+    ],
+    "answer": "A. Type LoadBalancer est utilisé; B. Ingress peut être configuré; D. NodePort peut être utilisé en test; E. Un Ingress Controller est requis pour les règles HTTP",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "question": "Kubernetes stocke son état dans :",
+    "options": [
+      "A. Horizon",
+      "B. etcd",
+      "C. MariaDB",
+      "D. Cluster distribué clé-valeur",
+      "E. /tmp",
+      "F. Encrypted secrets (optionnel)"
+    ],
+    "answer": "B. etcd; D. Cluster distribué clé-valeur; F. Encrypted secrets (optionnel)",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 77,
+    "question": "Quels outils facilitent le déploiement automatisé d'applications Kubernetes ?",
+    "options": [
+      "A. Helm",
+      "B. ArgoCD",
+      "C. CephFS",
+      "D. Kustomize",
+      "E. GitOps pipelines",
+      "F. OpenStack Heat"
+    ],
+    "answer": "A. Helm; B. ArgoCD; D. Kustomize; E. GitOps pipelines",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 78,
+    "question": "Un ConfigMap est utilisé pour :",
+    "options": [
+      "A. Injecter des variables d’environnement",
+      "B. Monter un fichier de configuration dans un pod",
+      "C. Gérer les volumes",
+      "D. Appliquer une règle RBAC",
+      "E. Rendre dynamique une configuration sans redéploiement"
+    ],
+    "answer": "A. Injecter des variables d’environnement; B. Monter un fichier de configuration dans un pod; E. Rendre dynamique une configuration sans redéploiement",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 79,
+    "question": "Quelles pratiques garantissent une meilleure disponibilité d’un cluster Kubernetes ?",
+    "options": [
+      "A. Maître redondant (HA)",
+      "B. Réplication des pods sur différents nœuds",
+      "C. Conteneur unique par pod uniquement",
+      "D. Utilisation de Probes (readiness/liveness)",
+      "E. Limites et requêtes bien définies"
+    ],
+    "answer": "A. Maître redondant (HA); B. Réplication des pods sur différents nœuds; D. Utilisation de Probes (readiness/liveness); E. Limites et requêtes bien définies",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 80,
+    "question": "Dans Kubernetes, les annotations :",
+    "options": [
+      "A. Sont des métadonnées étendues",
+      "B. Ne sont pas utilisées dans les selectors",
+      "C. Peuvent contenir des infos pour des outils externes",
+      "D. Remplacent les labels",
+      "E. Peuvent stocker des URLs ou identifiants trace"
+    ],
+    "answer": "A. Sont des métadonnées étendues; B. Ne sont pas utilisées dans les selectors; C. Peuvent contenir des infos pour des outils externes; E. Peuvent stocker des URLs ou identifiants trace",
+    "category": "Conteneurs & Orchestration",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 81,
+    "question": "Selon le NIST, quelle caractéristique n’est PAS essentielle au Cloud Computing ?",
+    "options": [
+      "a) L’élasticité rapide",
+      "b) L’intervention humaine systématique du fournisseur",
+      "c) Le libre-service à la demande",
+      "d) La mutualisation des ressources (Multi-tenant)"
+    ],
+    "answer": "b) L’intervention humaine systématique du fournisseur",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 82,
+    "question": "Quel modèle de facturation est le plus courant dans le Cloud Computing ?",
+    "options": [
+      "a) Paiement par licence fixe annuelle",
+      "b) Paiement à l’usage (Pay-per-use)",
+      "c) Gratuité totale",
+      "d) Achat de serveurs physiques"
+    ],
+    "answer": "b) Paiement à l’usage (Pay-per-use)",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 83,
+    "question": "Un Cloud réservé exclusivement à une seule organisation est appelé :",
+    "options": [
+      "a) Cloud Public",
+      "b) Cloud Hybride",
+      "c) Cloud Communautaire",
+      "d) Cloud Privé"
+    ],
+    "answer": "d) Cloud Privé",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 84,
+    "question": "Quel modèle de service fournit l’infrastructure sous forme de machines virtuelles ?",
+    "options": [
+      "a) IaaS",
+      "b) PaaS",
+      "c) SaaS",
+      "d) DaaS"
+    ],
+    "answer": "a) IaaS",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 85,
+    "question": "Amazon Web Services (AWS) EC2 est un exemple typique de :",
+    "options": [
+      "a) SaaS 1",
+      "b) PaaS",
+      "c) IaaS",
+      "d) FaaS"
+    ],
+    "answer": "c) IaaS",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 86,
+    "question": "Dans un centre de données, quelle architecture de stockage utilise le réseau en mode bloc ?",
+    "options": [
+      "a) DAS (Direct Attached Storage)",
+      "b) NAS (Network Attached Storage)",
+      "c) SAN (Storage Area Network)",
+      "d) Clé USB"
+    ],
+    "answer": "c) SAN (Storage Area Network)",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 87,
+    "question": "Quelle architecture RAID offre des performances élevées en répartissant les données, mais sans aucune redondance ?",
+    "options": [
+      "a) RAID 0",
+      "b) RAID 1",
+      "c) RAID 3",
+      "d) RAID 5"
+    ],
+    "answer": "a) RAID 0",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 88,
+    "question": "Quel type de RAID utilise l’écriture miroir (les données sont copiées à l’identique sur deux disques) ?",
+    "options": [
+      "a) RAID 0",
+      "b) RAID 1",
+      "c) RAID 4",
+      "d) RAID 5"
+    ],
+    "answer": "b) RAID 1",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 89,
+    "question": "Quel type de RAID répartit à la fois les informations et la parité sur l’ensemble des disques ?",
+    "options": [
+      "a) RAID 0",
+      "b) RAID 1",
+      "c) RAID 3",
+      "d) RAID 5"
+    ],
+    "answer": "d) RAID 5",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 90,
+    "question": "Parmi les éléments suivants, lequel n’est pas une fonction principale d’un Datacenter ?",
+    "options": [
+      "a) Le traitement des données (Serveurs)",
+      "b) Le refroidissement et l’alimentation",
+      "c) Le développement logiciel direct par les utilisateurs finaux",
+      "d) Le stockage et la communication réseau"
+    ],
+    "answer": "c) Le développement logiciel direct par les utilisateurs finaux",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 91,
+    "question": "Qu’est-ce qu’un hyperviseur de Type 1 (Natif) ?",
+    "options": [
+      "a) Il s’installe au-dessus d’un système d’exploitation hôte existant (ex: Windows ou macOS).",
+      "b) Il s’installe directement sur la couche matérielle du serveur. 2",
+      "c) Il émule uniquement les applications web.",
+      "d) Il est uniquement utilisé pour la virtualisation du stockage."
+    ],
+    "answer": "b) Il s’installe directement sur la couche matérielle du serveur. 2",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 92,
+    "question": "Lequel de ces logiciels est un hyperviseur de Type 2 (Hébergé) ?",
+    "options": [
+      "a) VMware ESXi",
+      "b) Microsoft Hyper-V",
+      "c) VirtualBox",
+      "d) Xen"
+    ],
+    "answer": "c) VirtualBox",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 93,
+    "question": "En virtualisation réseau, quel outil se comporte comme un commutateur (switch) virtuel avec gestion des VLANs ?",
+    "options": [
+      "a) Linux Bridge",
+      "b) Open vSwitch",
+      "c) Routeur physique Cisco",
+      "d) Hub Ethernet"
+    ],
+    "answer": "b) Open vSwitch",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 94,
+    "question": "Quel est le principal avantage de la virtualisation du stockage ?",
+    "options": [
+      "a) Augmenter physiquement la taille des disques durs.",
+      "b) Séparer la présentation logique de la réalité physique de l’espace de stockage.",
+      "c) Éviter l’utilisation de câbles réseau.",
+      "d) Remplacer la mémoire RAM des serveurs."
+    ],
+    "answer": "b) Séparer la présentation logique de la réalité physique de l’espace de stockage.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 95,
+    "question": "Comment appelle-t-on également le Virtual Machine Monitor (VMM) ?",
+    "options": [
+      "a) Le noyau hôte",
+      "b) L’hyperviseur",
+      "c) Le conteneur",
+      "d) Le routeur virtuel"
+    ],
+    "answer": "b) L’hyperviseur",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 96,
+    "question": "Quelle est la principale différence entre une machine virtuelle et un conteneur ?",
+    "options": [
+      "a) Les machines virtuelles sont plus légères que les conteneurs.",
+      "b) Les conteneurs embarquent chacun leur propre noyau système (Kernel).",
+      "c) Les conteneurs partagent le même noyau Linux du système hôte.",
+      "d) La virtualisation n’isole pas les processus, contrairement aux conteneurs."
+    ],
+    "answer": "c) Les conteneurs partagent le même noyau Linux du système hôte.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 97,
+    "question": "Quelle technologie Linux permet de limiter et contrôler l’utilisation des ressources (CPU, RAM) par un groupe de processus ?",
+    "options": [
+      "a) Namespaces",
+      "b) cgroups (Control Groups)",
+      "c) Chroot",
+      "d) LVM"
+    ],
+    "answer": "b) cgroups (Control Groups)",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 98,
+    "question": "Quelle technologie Linux permet d’isoler l’environnement d’un processus (PID, réseau, points de montage) ? 3",
+    "options": [
+      "a) cgroups",
+      "b) Hyper-V",
+      "c) Namespaces",
+      "d) RAID"
+    ],
+    "answer": "c) Namespaces",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 99,
+    "question": "Quelle commande Docker est utilisée pour lister les conteneurs en cours d’exécution ?",
+    "options": [
+      "a) docker images",
+      "b) docker build",
+      "c) docker ps",
+      "d) docker rm"
+    ],
+    "answer": "c) docker ps",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 100,
+    "question": "Que permet de faire la commande docker build ?",
+    "options": [
+      "a) Démarrer un conteneur arrêté.",
+      "b) Créer une nouvelle image à partir d’un fichier Dockerfile.",
+      "c) Supprimer tous les conteneurs existants.",
+      "d) Pousser une image sur le Docker Hub."
+    ],
+    "answer": "b) Créer une nouvelle image à partir d’un fichier Dockerfile.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 101,
+    "question": "Dans le modèle IaaS, l’utilisateur est responsable de la gestion de :",
+    "options": [
+      "a) La climatisation du Datacenter.",
+      "b) La virtualisation (Hyperviseur).",
+      "c) Les serveurs matériels.",
+      "d) Le système d’exploitation invité (OS), les middlewares et les applications."
+    ],
+    "answer": "d) Le système d’exploitation invité (OS), les middlewares et les applications.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 102,
+    "question": "Dans OpenStack, quel composant est responsable du service de calcul (fourniture des machines virtuelles) ?",
+    "options": [
+      "a) Keystone",
+      "b) Swift",
+      "c) Nova",
+      "d) Horizon"
+    ],
+    "answer": "c) Nova",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 103,
+    "question": "Quel est le rôle du service Keystone dans l’architecture OpenStack ?",
+    "options": [
+      "a) Le stockage objet.",
+      "b) La gestion du réseau.",
+      "c) L’authentification et l’autorisation (Service d’identité).",
+      "d) Le tableau de bord web."
+    ],
+    "answer": "c) L’authentification et l’autorisation (Service d’identité).",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 104,
+    "question": "Dans OpenStack, Swift est un service de :",
+    "options": [
+      "a) Stockage d’objets (Object Storage).",
+      "b) Stockage bloc (Block Storage).",
+      "c) Déploiement de conteneurs.",
+      "d) Virtualisation du réseau. 4"
+    ],
+    "answer": "a) Stockage d’objets (Object Storage).",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 105,
+    "question": "Comment s’appelle l’interface graphique (Dashboard) permettant de gérer les services OpenStack ?",
+    "options": [
+      "a) Nova",
+      "b) Cinder",
+      "c) Neutron",
+      "d) Horizon"
+    ],
+    "answer": "d) Horizon",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 106,
+    "question": "Que fournit principalement une plateforme PaaS (Platform as a Service) ?",
+    "options": [
+      "a) Uniquement des serveurs nus.",
+      "b) Un environnement d’exécution, des langages de programmation et des bases de données.",
+      "c) Un logiciel CRM prêt à l’emploi.",
+      "d) L’accès direct aux disques physiques du Datacenter."
+    ],
+    "answer": "b) Un environnement d’exécution, des langages de programmation et des bases de données.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 107,
+    "question": "Parmi ces solutions, laquelle est un exemple de PaaS ?",
+    "options": [
+      "a) Microsoft Word",
+      "b) Google App Engine",
+      "c) AWS EC2",
+      "d) VirtualBox"
+    ],
+    "answer": "b) Google App Engine",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 108,
+    "question": "Dans OpenShift, que permet de faire le mode Source-To-Image (S2I) ?",
+    "options": [
+      "a) Transformer une image Docker en code source lisible.",
+      "b) Construire automatiquement une application en combinant le code source et une image de base (builder image).",
+      "c) Supprimer les images non utilisées dans le registre.",
+      "d) Convertir une machine virtuelle en conteneur."
+    ],
+    "answer": "b) Construire automatiquement une application en combinant le code source et une image de base (builder image).",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 109,
+    "question": "Quel composant logiciel est au cœur de la plateforme OpenShift de Red Hat ?",
+    "options": [
+      "a) Kubernetes",
+      "b) OpenStack",
+      "c) VMware vSphere",
+      "d) Xen"
+    ],
+    "answer": "a) Kubernetes",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 110,
+    "question": "Quel est un avantage majeur du PaaS pour un développeur ?",
+    "options": [
+      "a) Il doit installer manuellement le système d’exploitation.",
+      "b) Il peut se concentrer sur le code de l’application (Zéro footprint de gestion d’infrastructure).",
+      "c) Il a un contrôle total sur les routeurs physiques.",
+      "d) Il n’a plus besoin d’écrire de code."
+    ],
+    "answer": "b) Il peut se concentrer sur le code de l’application (Zéro footprint de gestion d’infrastructure).",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 111,
+    "question": "Qu’est-ce que le modèle SaaS (Software as a Service) ?",
+    "options": [
+      "a) L’achat d’un logiciel sur CD-ROM. 5",
+      "b) L’exploitation d’une application mise à disposition à distance et facturée sous forme d’abonnement.",
+      "c) La location de serveurs physiques.",
+      "d) Un système d’exploitation open source."
+    ],
+    "answer": "b) L’exploitation d’une application mise à disposition à distance et facturée sous forme d’abonnement.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 112,
+    "question": "Dans l’architecture SaaS, que signifie le terme Multitenancy (Multi-locataires) ?",
+    "options": [
+      "a) Une application différente est installée pour chaque client sur des serveurs séparés.",
+      "b) Plusieurs clients partagent la même instance d’application et la même infrastructure, mais leurs données sont isolées.",
+      "c) Les utilisateurs doivent louer plusieurs bases de données.",
+      "d) L’application n’est accessible que depuis un réseau local."
+    ],
+    "answer": "b) Plusieurs clients partagent la même instance d’application et la même infrastructure, mais leurs données sont isolées.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 113,
+    "question": "Salesforce et Office 365 sont des exemples de :",
+    "options": [
+      "a) IaaS",
+      "b) PaaS",
+      "c) SaaS",
+      "d) FaaS"
+    ],
+    "answer": "c) SaaS",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 114,
+    "question": "Selon la méthodologie \"12-factor app\" pour les applications Cloud natives, comment doivent s’exécuter les processus applicatifs ?",
+    "options": [
+      "a) Sans état (Stateless).",
+      "b) Avec conservation locale de l’état (Stateful) sur le disque dur du serveur web.",
+      "c) Uniquement sur des machines physiques.",
+      "d) En stockant toutes les données en mémoire vive de façon permanente."
+    ],
+    "answer": "a) Sans état (Stateless).",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 115,
+    "question": "Pourquoi découper une application monolithique en Microservices ?",
+    "options": [
+      "a) Pour rendre le code plus difficile à lire.",
+      "b) Pour lier fortement toutes les fonctionnalités entre elles.",
+      "c) Pour permettre un développement, un déploiement et une scalabilité indépendants des différents composants.",
+      "d) Pour utiliser un seul langage de programmation obligatoire."
+    ],
+    "answer": "c) Pour permettre un développement, un déploiement et une scalabilité indépendants des différents composants.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 116,
+    "question": "Dans l’orchestrateur Kubernetes, quelle est la plus petite unité déployable et gérable ?",
+    "options": [
+      "a) Le Conteneur (Docker)",
+      "b) Le Pod",
+      "c) Le Minion",
+      "d) Le Master"
+    ],
+    "answer": "b) Le Pod",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 117,
+    "question": "Quel est le rôle du nœud Master dans Kubernetes ?",
+    "options": [
+      "a) Exécuter uniquement les applications des utilisateurs.",
+      "b) Fournir le stockage physique des bases de données.",
+      "c) Être le point de contrôle central qui gère et orchestre le cluster. 6",
+      "d) Surveiller uniquement la consommation électrique."
+    ],
+    "answer": "c) Être le point de contrôle central qui gère et orchestre le cluster. 6",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 118,
+    "question": "Dans l’architecture d’un nœud de travail (Minion/Node) Kubernetes, quel composant communique avec le Master et gère l’état des conteneurs locaux ?",
+    "options": [
+      "a) cAdvisor",
+      "b) proxy",
+      "c) kubelet",
+      "d) etcd"
+    ],
+    "answer": "c) kubelet",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 119,
+    "question": "Que signifie le sigle CI/CD dans le contexte DevOps ?",
+    "options": [
+      "a) Cloud Infrastructure / Cloud Development",
+      "b) Continuous Integration / Continuous Deployment (Intégration et Déploiement Continus)",
+      "c) Container Isolation / Container Docker",
+      "d) Computing Integration / Computing Distribution"
+    ],
+    "answer": "b) Continuous Integration / Continuous Deployment (Intégration et Déploiement Continus)",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 120,
+    "question": "Quel est l’objectif fondamental de la culture DevOps ?",
+    "options": [
+      "a) Remplacer tous les développeurs par des outils automatisés.",
+      "b) Séparer physiquement les équipes de développement (Dev) et d’exploitation (Ops).",
+      "c) Rapprocher et faire collaborer les équipes de développement (Dev) et d’exploitation (Ops) pour accélérer la livraison de logiciels fiables.",
+      "d) Exclure les tests de sécurité du cycle de développement. 7"
+    ],
+    "answer": "c) Rapprocher et faire collaborer les équipes de développement (Dev) et d’exploitation (Ops) pour accélérer la livraison de logiciels fiables.",
+    "category": "Fondamentaux et Architectures du Cloud Computing",
+    "difficulty": "easy",
+    "explanation": ""
+  },
+  {
+    "id": 121,
+    "question": "Dans un modèle PaaS, le fournisseur de cloud gère typiquement tout SAUF :",
+    "options": [
+      "A. Le système d’exploitation",
+      "B. Les applications développées par le client et ses données",
+      "C. Le matériel serveur",
+      "D. Les bases de données (en tant que service managé)"
+    ],
+    "answer": "B. Les applications développées par le client et ses données",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "En PaaS (Platform as a Service), le fournisseur prend en charge l’infrastructure, l’OS, et souvent les bases de données managées. Seul le code et les données de l’application relèvent du client."
+  },
+  {
+    "id": 122,
+    "question": "Quelle est la différence fondamentale entre un conteneur et une machine virtuelle ?",
+    "options": [
+      "A. Un conteneur utilise toujours moins de mémoire qu’une VM",
+      "B. Un conteneur ne peut exécuter qu’une seule application",
+      "C. Un conteneur fonctionne uniquement sous Linux",
+      "D. Un conteneur partage le noyau du système d’exploitation hôte"
+    ],
+    "answer": "D. Un conteneur partage le noyau du système d’exploitation hôte",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Contrairement à une VM, un conteneur partage le noyau de l’OS hôte. Cela rend les conteneurs plus légers. Les réponses A et B sont fausses car les conteneurs peuvent exécuter plusieurs applications."
+  },
+  {
+    "id": 123,
+    "question": "Qu’est-ce qu’une image de conteneur ?",
+    "options": [
+      "A. Est construite à partir d’un fichier de définitions (ex : Dockerfile)",
+      "B. Est immuable : une fois construite, elle ne change pas",
+      "C. Contient un noyau de système d’exploitation complet",
+      "D. Un paquet logiciel léger, autonome et exécutable",
+      "E. Inclut le code de l’application, un runtime, les outils système, les bibliothèques et les paramètres"
+    ],
+    "answer": "A. Est construite à partir d’un fichier de définitions (ex : Dockerfile); B. Est immuable : une fois construite, elle ne change pas; D. Un paquet logiciel léger, autonome et exécutable; E. Inclut le code de l’application, un runtime, les outils système, les bibliothèques et les paramètres",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Une image Docker est un paquet autonome, léger et immuable contenant tout le nécessaire pour exécuter une application. Elle est construite à partir d’un Dockerfile. Elle ne contient pas de noyau OS complet (C est donc incorrect). 1"
+  },
+  {
+    "id": 124,
+    "question": "Quels composants matériels assurent la continuité et la qualité de l’alimentation électrique dans un datacenter Cloud ?",
+    "options": [
+      "A. Simples multiprises domestiques",
+      "B. Onduleurs (UPS - Uninterruptible Power Supply)",
+      "C. Multiples arrivées électriques indépendantes du réseau public (Feed A/B)",
+      "D. Groupes électrogènes pour les pannes prolongées",
+      "E. Panneaux solaires comme unique source d’alimentation principale"
+    ],
+    "answer": "B. Onduleurs (UPS - Uninterruptible Power Supply); C. Multiples arrivées électriques indépendantes du réseau public (Feed A/B); D. Groupes électrogènes pour les pannes prolongées",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "— B. Les UPS assurent la protection contre les coupures brèves et les fluctuations. — C. Les alimentations redondantes (A/B) assurent la tolérance aux pannes. — D. Les groupes électrogènes prennent le relais en cas de panne prolongée. — A et E sont incorrects : non adaptés à un datacenter professionnel."
+  },
+  {
+    "id": 125,
+    "question": "Pourquoi la sécurité du firmware (BIOS/UEFI, BMC, NIC, SSD) est-elle critique dans les infrastructures Cloud ?",
+    "options": [
+      "A. Un firmware compromis peut donner un accès persistant et à bas niveau au système, difficile à détecter.",
+      "B. Les mises à jour de firmware doivent être sécurisées (signées numériquement) pour éviter l’installation de versions malveillantes.",
+      "C. Peut permettre de contourner les contrôles de sécurité du système d’exploitation.",
+      "D. Des mécanismes comme ”Secure Boot” visent à garantir l’intégrité du firmware et du chargeur de démarrage.",
+      "E. Le firmware est non exécutable et ne présente donc aucun risque."
+    ],
+    "answer": "A. Un firmware compromis peut donner un accès persistant et à bas niveau au système, difficile à détecter.; B. Les mises à jour de firmware doivent être sécurisées (signées numériquement) pour éviter l’installation de versions malveillantes.; C. Peut permettre de contourner les contrôles de sécurité du système d’exploitation.; D. Des mécanismes comme ”Secure Boot” visent à garantir l’intégrité du firmware et du chargeur de démarrage.",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Le firmware agit à un niveau bas dans la hiérarchie logicielle. Un firmware compromis peut compromettre tout le système. Les réponses A à D soulignent les principaux risques. E est fausse : le firmware peut être exécuté (ex : BIOS, UEFI) et peut être une cible d’attaque."
+  },
+  {
+    "id": 126,
+    "question": "Que signifie ”immutabilité” dans le contexte des conteneurs ?",
+    "options": [
+      "A. Les conteneurs ne peuvent pas être arrêtés une fois démarrés",
+      "B. Les conteneurs ne devraient pas être modifiés après leur démarrage mais recréés",
+      "C. Les conteneurs conservent toujours leurs données",
+      "D. Les conteneurs ne sont pas être copiés"
+    ],
+    "answer": "B. Les conteneurs ne devraient pas être modifiés après leur démarrage mais recréés",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "L’immutabilité signifie que l’image d’un conteneur ne change pas. Pour toute modification, on crée une nouvelle image. Cela améliore la cohérence et la reproductibilité dans les environnements DevOps."
+  },
+  {
+    "id": 127,
+    "question": "Quels sont les avantages majeurs de l’utilisation des conteneurs dans les environnements Cloud ? 2",
+    "options": [
+      "A. Efficacité des ressources : meilleure densité d’applications par hôte par rapport aux VMs.",
+      "B. Sécurité intrinsèque sans configuration supplémentaire.",
+      "C. Déploiement et mise à l’échelle rapides des applications.",
+      "D. Facilitation des architectures microservices.",
+      "E. Portabilité accrue des applications entre différents environnements (ddéveloppement, test, production, clouds différents).",
+      "F. Cohérence de l’environnement d’exécution."
+    ],
+    "answer": "A. Efficacité des ressources : meilleure densité d’applications par hôte par rapport aux VMs.; C. Déploiement et mise à l’échelle rapides des applications.; D. Facilitation des architectures microservices.; E. Portabilité accrue des applications entre différents environnements (ddéveloppement, test, production, clouds différents).; F. Cohérence de l’environnement d’exécution.",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Les conteneurs offrent de nombreux avantages en termes de légèreté, rapidité de déploiement, portabilité et support natif des microservices. La réponse B est incorrecte : les conteneurs nécessitent des configurations de sécurité adaptées."
+  },
+  {
+    "id": 128,
+    "question": "Quel modèle de déploiement Cloud implique que l’infrastructure est détenue et exploitée par un fournisseur tiers et partagée par plusieurs organisations via Internet ?",
+    "options": [
+      "A. Cloud Hybride (Hybrid Cloud)",
+      "B. Cloud Privé (Private Cloud)",
+      "C. Cloud Public (Public Cloud)",
+      "D. Cloud Communautaire (Community Cloud)"
+    ],
+    "answer": "C. Cloud Public (Public Cloud)",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le Cloud Public est fourni par des prestataires comme AWS, Azure ou GCP. L’infrastructure est partagée entre plusieurs clients via Internet. Les autres modèles impliquent un certain niveau de propriété ou de contrôle privé."
+  },
+  {
+    "id": 129,
+    "question": "Pourquoi le stockage partagé (NAS ou SAN) est-il important pour de nombreuses fonctionnalités avancées de virtualisation ?",
+    "options": [
+      "A. Facilite la gestion centralisée des images et des disques des VMs.",
+      "B. Est une condition nécessaire pour la migration à chaud (Live Migration) des VMs.",
+      "C. N’est utile que pour les sauvegardes.",
+      "D. Améliore les performances CPU des VMs.",
+      "E. Permet à plusieurs hôtes d’accéder simultanément aux mêmes données (disques VM).",
+      "F. Permet aux solutions de Haute Disponibilité (HA) de redémarrer automatiquement une VM sur un autre hôte en cas de panne matérielle."
+    ],
+    "answer": "A. Facilite la gestion centralisée des images et des disques des VMs.; B. Est une condition nécessaire pour la migration à chaud (Live Migration) des VMs.; E. Permet à plusieurs hôtes d’accéder simultanément aux mêmes données (disques VM).; F. Permet aux solutions de Haute Disponibilité (HA) de redémarrer automatiquement une VM sur un autre hôte en cas de panne matérielle.",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Le stockage partagé est essentiel pour la haute disponibilité, la migration à chaud, et la gestion centralisée. Les performances CPU (D) ne sont pas directement liées au stockage, et C est réducteur."
+  },
+  {
+    "id": 130,
+    "question": "Quel est l’un des principaux avantages économiques du Cloud Computing pour les entreprises ? 3",
+    "options": [
+      "A. Transformation des dépenses d’investissement (CapEx) en dépenses d’exploitation (OpEx)",
+      "B. Augmentation des dépenses d’investissement initial (CapEx)",
+      "C. Nécessité d’acheter et de maintenir son propre matériel physique en grande quantité",
+      "D. Coûts fixes élevés indépendamment de l’utilisation"
+    ],
+    "answer": "A. Transformation des dépenses d’investissement (CapEx) en dépenses d’exploitation (OpEx)",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le Cloud permet aux entreprises de payer à l’usage (modèle OpEx), évitant des investissements initiaux lourds en matériel (CapEx). C’est un modèle économique flexible."
+  },
+  {
+    "id": 131,
+    "question": "Qu’est-ce que le “network fabric” ?",
+    "options": [
+      "A. Un protocole de routage",
+      "B. Un type de switch",
+      "C. L’ensemble interconnecté des composants réseau formant une topologie unifiée",
+      "D. Un cˆable réseau spécifique"
+    ],
+    "answer": "C. L’ensemble interconnecté des composants réseau formant une topologie unifiée",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Un ”network fabric” désigne une architecture réseau unifiée, flexible et hautement interconnectée (ex : spine-leaf), souvent utilisée dans les datacenters."
+  },
+  {
+    "id": 132,
+    "question": "Quelles caractéristiques sont importantes pour les cartes réseaux (NICs) des serveurs Cloud ?",
+    "options": [
+      "A. Connecteur BNC pour coaxial",
+      "B. Multiples ports pour la redondance et l’agrégation de liens",
+      "C. Vitesses de connexion élevées (ex : 10 Gbps, 25 Gbps, 40 Gbps, 100 Gbps, 200+ Gbps)",
+      "D. Support RDMA (Remote Direct Memory Access - via RoCE ou iWARP) pour faible latence",
+      "E. Support du déchargement TCP/IP (TOE) pour réduire la charge CPU",
+      "F. Support de la virtualisation d’E/S (ex : SR-IOV) pour un accès direct des VMs au matériel"
+    ],
+    "answer": "B. Multiples ports pour la redondance et l’agrégation de liens; C. Vitesses de connexion élevées (ex : 10 Gbps, 25 Gbps, 40 Gbps, 100 Gbps, 200+ Gbps); D. Support RDMA (Remote Direct Memory Access - via RoCE ou iWARP) pour faible latence; E. Support du déchargement TCP/IP (TOE) pour réduire la charge CPU; F. Support de la virtualisation d’E/S (ex : SR-IOV) pour un accès direct des VMs au matériel",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Les cartes réseau des serveurs cloud doivent permettre haute performance, faible latence, virtualisation, agrégation de liens et tolérance aux pannes. Le connecteur BNC (A) est obsolète."
+  },
+  {
+    "id": 133,
+    "question": "Quelles affirmations décrivent correctement ce qu’est un conteneur dans le contexte informatique moderne ?",
+    "options": [
+      "A. Une machine virtuelle complète avec son propre noyau de système d’exploitation.",
+      "B. Une unité standardisée de logiciel qui package le code et toutes ses dépendances. 4",
+      "C. Utilise des fonctionnalités du noyau Linux comme les namespaces et les cgroups pour l’isolation et la limitation des ressources.",
+      "D. Une forme de virtualisation au niveau du système d’exploitation (OS-level virtualization).",
+      "E. Nécessite un hyperviseur de Type 1 pour fonctionner.",
+      "F. Permet aux applications de s’exécuter rapidement et de manière fiable d’un environnement à un autre."
+    ],
+    "answer": "B. Une unité standardisée de logiciel qui package le code et toutes ses dépendances. 4; C. Utilise des fonctionnalités du noyau Linux comme les namespaces et les cgroups pour l’isolation et la limitation des ressources.; D. Une forme de virtualisation au niveau du système d’exploitation (OS-level virtualization).; F. Permet aux applications de s’exécuter rapidement et de manière fiable d’un environnement à un autre.",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Un conteneur n’est pas une VM complète (contrairement à A), ni dépendant d’un hyperviseur Type 1 (E). Il repose sur l’OS hôte et utilise les mécanismes du noyau pour isoler les processus."
+  },
+  {
+    "id": 134,
+    "question": "Qu’est-ce que l’élasticité dans le contexte du cloud computing ?",
+    "options": [
+      "A. La capacité à stocker des données de manière permanente",
+      "B. La capacité à augmenter ou diminuer automatiquement les ressources selon les besoins",
+      "C. La vitesse de connexion au réseau",
+      "D. La sécurité des données"
+    ],
+    "answer": "B. La capacité à augmenter ou diminuer automatiquement les ressources selon les besoins",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "L’élasticité est la capacité d’adapter dynamiquement les ressources (CPU, RAM, stockage) à la demande. C’est un concept clé du cloud."
+  },
+  {
+    "id": 135,
+    "question": "Qu’est-ce qu’un hyperviseur de type 1 ?",
+    "options": [
+      "A. Un logiciel de monitoring réseau",
+      "B. Un logiciel s’exécutant directement sur le matériel"
+    ],
+    "answer": "B. Un logiciel s’exécutant directement sur le matériel",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Un hyperviseur de type 1 (bare-metal) s’exécute directement sur le matériel physique, contrairement au type 2 qui fonctionne au-dessus d’un OS hôte."
+  },
+  {
+    "id": 136,
+    "question": "Quels sont les cas d’usage typiques pour les technologies de conteneurs ?",
+    "options": [
+      "A. Création d’environnements de ddéveloppement et de test reproductibles",
+      "B. Plateformes en tant que Service (PaaS)",
+      "C. Exécution d’applications existantes (”lift and shift”) vers des conteneurs",
+      "D. Exécution de postes de travail complets avec interface graphique",
+      "E. Traitement de systèmes d’exploitation et tˆaches de calcul haute performance (HPC)"
+    ],
+    "answer": "A. Création d’environnements de ddéveloppement et de test reproductibles; B. Plateformes en tant que Service (PaaS); C. Exécution d’applications existantes (”lift and shift”) vers des conteneurs; E. Traitement de systèmes d’exploitation et tˆaches de calcul haute performance (HPC)",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Les conteneurs sont très utilisés pour le ddéveloppement, le déploiement rapide, et les migrations d’applications existantes. D est faux, car les conteneurs ne sont pas adaptés à l’exécution de GUI complètes. 5"
+  },
+  {
+    "id": 137,
+    "question": "Dans quels scénarios chaque technologie (conteneurs, VMs) est-elle typiquement privilégiée ? (Choisissez toutes les bonnes réponses)",
+    "options": [
+      "A. VMs : Pour exécuter des applications nécessitant un accès direct à du matériel spécifique (via passthrough)",
+      "B. Conteneurs : Quand la densité et l’efficacité des ressources sont primordiales.",
+      "C. VMs : Pour des déploiements nécessitant un démarrage ultra-rapide.",
+      "D. VMs : Hébergement d’OS différents de l’hôte, applications legacy, isolation de sécurité forte requise, infrastructure IaaS."
+    ],
+    "answer": "A. VMs : Pour exécuter des applications nécessitant un accès direct à du matériel spécifique (via passthrough); B. Conteneurs : Quand la densité et l’efficacité des ressources sont primordiales.; D. VMs : Hébergement d’OS différents de l’hôte, applications legacy, isolation de sécurité forte requise, infrastructure IaaS.",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Les conteneurs sont légers et efficaces, mais les VMs sont mieux adaptées pour l’isolation complète, l’accès au matériel, ou l’utilisation d’OS hétérogènes. La réponse C est incorrecte : ce sont les conteneurs qui démarrent plus vite."
+  },
+  {
+    "id": 138,
+    "question": "Quel type de stockage Cloud est idéal pour stocker de grandes quantités de données non structurées et y accéder via des API HTTP ?",
+    "options": [
+      "A. Stockage Bloc",
+      "B. Stockage Objet",
+      "C. Stockage Fichier / NAS",
+      "D. Stockage ´Éphémère"
+    ],
+    "answer": "B. Stockage Objet",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le stockage objet (ex : Amazon S3) est conçu pour les données non structurées et s’interface via HTTP/HTTPS. Il est scalable et adapté au cloud."
+  },
+  {
+    "id": 139,
+    "question": "Un Cloud partagé par plusieurs organisations ayant des préoccupations communes est un :",
+    "options": [
+      "A. Cloud Communautaire",
+      "B. Cloud Hybride",
+      "C. Cloud Privé dédié",
+      "D. Cloud Public"
+    ],
+    "answer": "A. Cloud Communautaire",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le cloud communautaire est partagé entre plusieurs entités partageant des besoins similaires (ex : secteur public, institutions de recherche)."
+  },
+  {
+    "id": 140,
+    "question": "Une infrastructure Cloud exploitée uniquement pour une seule organisation est appelée :",
+    "options": [
+      "A. Cloud Hybride",
+      "B. Cloud Privé",
+      "C. Cloud Public 6",
+      "D. Cloud Communautaire"
+    ],
+    "answer": "B. Cloud Privé",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Un cloud privé est dédié à une seule organisation, avec contrôle total sur l’infrastructure et la sécurité."
+  },
+  {
+    "id": 141,
+    "question": "Comment l’hyperviseur gère-t-il le mapping entre les adresses mémoire physiques vues par les VMs (Guest Physical Addresses - GPA) et les adresses physiques réelles de la machine hôte (Host Physical Addresses - HPA) ?",
+    "options": [
+      "A. L’hyperviseur alloue des pages de mémoire hôte aux VMs."
+    ],
+    "answer": "A. L’hyperviseur alloue des pages de mémoire hôte aux VMs.",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "L’hyperviseur gère la correspondance entre les GPA et les HPA via une table de pages. Il isole la mémoire de chaque VM et en assure la gestion."
+  },
+  {
+    "id": 142,
+    "question": "Qu’est-ce que la virtualisation matérielle assistée ?",
+    "options": [
+      "A. Une méthode de partage de ressources GPU",
+      "B. Un type de virtualisation réseau",
+      "C. Un ensemble d’extensions du processeur permettant une virtualisation plus efficace",
+      "D. Une technique de virtualisation purement logicielle"
+    ],
+    "answer": "C. Un ensemble d’extensions du processeur permettant une virtualisation plus efficace",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Elle repose sur des extensions matérielles comme Intel VT-x ou AMD-V, qui permettent à l’hyperviseur d’exécuter directement certaines instructions."
+  },
+  {
+    "id": 143,
+    "question": "Quels protocoles ou technologies réseau sont utilisés pour les systèmes de stockage en réseau (NAS/SAN) ?",
+    "options": [
+      "A. iSCSI (Internet SCSI)",
+      "B. Fibre Channel (FC) et FCoE",
+      "C. RDMA (RoCE, iWARP)",
+      "D. SMB/CIFS (Server Message Block)",
+      "E. NFS (Network File System)",
+      "F. HTTP/HTTPS"
+    ],
+    "answer": "A. iSCSI (Internet SCSI); B. Fibre Channel (FC) et FCoE; C. RDMA (RoCE, iWARP); D. SMB/CIFS (Server Message Block); E. NFS (Network File System); F. HTTP/HTTPS",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Tous ces protocoles sont utilisés pour accéder au stockage NAS ou SAN selon le contexte (partage de fichiers, accès bloc, performance élevée)."
+  },
+  {
+    "id": 144,
+    "question": "Qu’est-ce que le ”CPU scheduling” dans un environnement virtualisé ?",
+    "options": [
+      "A. La virtualisation des cœurs processeur",
+      "B. La distribution des charges entre processeurs physiques",
+      "C. L’attribution du temps de processeur aux différentes machines virtuelles",
+      "D. L’optimisation de la fréquence du processeur 7"
+    ],
+    "answer": "C. L’attribution du temps de processeur aux différentes machines virtuelles",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le CPU scheduling dans un hyperviseur détermine comment répartir le temps CPU entre les différentes VMs."
+  },
+  {
+    "id": 145,
+    "question": "Qu’est-ce que l’orchestration de conteneurs ?",
+    "options": [
+      "A. La documentation des conteneurs",
+      "B. La création d’images de conteneurs",
+      "C. La gestion automatisée du déploiement, de la mise à l’échelle et de la coordination des conteneurs",
+      "D. Le processus de sauvegarde des conteneurs"
+    ],
+    "answer": "C. La gestion automatisée du déploiement, de la mise à l’échelle et de la coordination des conteneurs",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "L’orchestration gère automatiquement les cycles de vie des conteneurs : déploiement, scalabilité, résilience (ex : Kubernetes, Docker Swarm)."
+  },
+  {
+    "id": 146,
+    "question": "Le logiciel qui crée et exécute des machines virtuelles (VM) est appelé :",
+    "options": [
+      "A. Hyperviseur (ou VMM - Virtual Machine Monitor)",
+      "B. Système d’exploitation invité (Guest OS)",
+      "C. Noyau (Kernel)",
+      "D. Conteneur"
+    ],
+    "answer": "A. Hyperviseur (ou VMM - Virtual Machine Monitor)",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "L’hyperviseur est responsable de la création, exécution et gestion des VMs. Il existe deux types : Type 1 (bare-metal) et Type 2 (hosted)."
+  },
+  {
+    "id": 147,
+    "question": "Quels types d’équipements matériels constituent l’épine dorsale du réseau dans un datacenter Cloud ?",
+    "options": [
+      "A. Hubs Ethernet",
+      "B. Commutateurs Spine",
+      "C. Commutateurs de bordure (Edge routers)",
+      "D. Commutateurs Top-of-Rack (ToR)",
+      "E. Commutateurs Leaf",
+      "F. ´Équilibreurs de charge matériels (Load Balancers)"
+    ],
+    "answer": "B. Commutateurs Spine; C. Commutateurs de bordure (Edge routers); D. Commutateurs Top-of-Rack (ToR); E. Commutateurs Leaf; F. ´Équilibreurs de charge matériels (Load Balancers)",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "L’architecture moderne spine-leaf structure les commutateurs pour un trafic efficace. Les hubs (A) sont obsolètes."
+  },
+  {
+    "id": 148,
+    "question": "Dans Docker, quelle est la fonction des volumes ?",
+    "options": [
+      "A. Améliorer les performances du conteneur",
+      "B. Augmenter la capacité de stockage du conteneur",
+      "C. Permettre la persistance des données en dehors du cycle de vie du conteneur",
+      "D. Faciliter la communication entre conteneurs 8"
+    ],
+    "answer": "B. Augmenter la capacité de stockage du conteneur; C. Permettre la persistance des données en dehors du cycle de vie du conteneur",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "medium",
+    "explanation": "Les volumes permettent de stocker les données indépendamment de la durée de vie du conteneur."
+  },
+  {
+    "id": 149,
+    "question": "Quels avantages apporte la virtualisation du stockage dans le Cloud ?",
+    "options": [
+      "A. Abstraction du matériel de stockage physique",
+      "B. Mise en commun des ressources de stockage",
+      "C. Permet l’indépendance des tiers de stockage avec migration automatisée",
+      "D. Allocation dynamique et flexible de l’espace (Thin Provisioning)",
+      "E. Facilitation de la gestion (snapshots, clones)",
+      "F. ´Elimination totale de la dépendance au type de disque spécifique"
+    ],
+    "answer": "A. Abstraction du matériel de stockage physique; B. Mise en commun des ressources de stockage; C. Permet l’indépendance des tiers de stockage avec migration automatisée; D. Allocation dynamique et flexible de l’espace (Thin Provisioning); E. Facilitation de la gestion (snapshots, clones)",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "La virtualisation du stockage apporte abstraction, flexibilité et agilité. F est incorrect : les contraintes matérielles persistent (ex : HDD vs SSD)."
+  },
+  {
+    "id": 150,
+    "question": "Quelles sont les caractéristiques matérielles typiques des systèmes de stockage objet ?",
+    "options": [
+      "A. Utilisation de serveurs denses en disques (ex : 60+ HDD par chˆassis)",
+      "B. Matériel standard pour réduire les coûts",
+      "C. CPU économes en énergie pour la distribution de données",
+      "D. SSD NVMe pour la haute performance (en option)",
+      "E. Nécessité de connexions Fibre Channel",
+      "F. Usage d’Erasure Coding pour la durabilité"
+    ],
+    "answer": "A. Utilisation de serveurs denses en disques (ex : 60+ HDD par chˆassis); B. Matériel standard pour réduire les coûts; C. CPU économes en énergie pour la distribution de données; D. SSD NVMe pour la haute performance (en option); F. Usage d’Erasure Coding pour la durabilité",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Le stockage objet privilégie les architectures économiques, évolutives et durables. Fibre Channel (E) n’est pas typique ici."
+  },
+  {
+    "id": 151,
+    "question": "Comparez les disques durs (HDD) et les disques SSD dans un contexte Cloud.",
+    "options": [
+      "A. Les SSD offrent plus d’IOPS que les HDD",
+      "B. Les SSD NVMe ont une latence bien plus faible",
+      "C. Les SSD consomment moins d’énergie et sont plus résistants aux chocs",
+      "D. Les HDD sont plus rapides que les SSD pour les accès aléatoires",
+      "E. Les HDD pour stockage froid, SSD pour données chaudes",
+      "F. Les HDD sont moins chers par Go que les SSD"
+    ],
+    "answer": "A. Les SSD offrent plus d’IOPS que les HDD; B. Les SSD NVMe ont une latence bien plus faible; C. Les SSD consomment moins d’énergie et sont plus résistants aux chocs; E. Les HDD pour stockage froid, SSD pour données chaudes; F. Les HDD sont moins chers par Go que les SSD",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Les SSD sont performants mais chers. Les HDD sont préférés pour l’archivage massif."
+  },
+  {
+    "id": 152,
+    "question": "Concernant la virtualisation imbriquée (Nested Virtualization), cochez toutes les bonnes réponses : 9",
+    "options": [
+      "A. Offre les mêmes performances que la virtualisation non imbriquée",
+      "B. Permet d’exécuter un hyperviseur dans une VM (L1 →L2)",
+      "C. Nécessite un support matériel spécifique du CPU",
+      "D. Peut complexifier réseau et stockage",
+      "E. Utile pour formation et test d’hyperviseur",
+      "F. Supportée par KVM, ESXi, Hyper-V"
+    ],
+    "answer": "B. Permet d’exécuter un hyperviseur dans une VM (L1 →L2); C. Nécessite un support matériel spécifique du CPU; D. Peut complexifier réseau et stockage; E. Utile pour formation et test d’hyperviseur; F. Supportée par KVM, ESXi, Hyper-V",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "La nested virtualization permet de simuler un hyperviseur dans un autre. Les performances (A) sont souvent dégradées."
+  },
+  {
+    "id": 153,
+    "question": "Qu’est-ce qu’un hyperviseur de type 1 (bare metal) ?",
+    "options": [
+      "A. Logiciel qui s’exécute directement sur le matériel",
+      "B. Couche intégrée au processeur",
+      "C. Système d’exploitation modifié",
+      "D. Application dans un OS"
+    ],
+    "answer": "A. Logiciel qui s’exécute directement sur le matériel",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le type 1 s’exécute sans OS hôte. Exemples : VMware ESXi, Microsoft Hyper- V, Xen."
+  },
+  {
+    "id": 154,
+    "question": "Différences entre conteneurs et machines virtuelles (VMs) :",
+    "options": [
+      "A. Les conteneurs nécessitent moins de ressources",
+      "B. Les VMs offrent une meilleure densité par hôte",
+      "C. Les conteneurs virtualisent l’OS, les VMs le matériel",
+      "D. L’isolation est plus forte avec les VMs",
+      "E. Les conteneurs partagent le noyau de l’OS hôte",
+      "F. Les conteneurs démarrent plus rapidement"
+    ],
+    "answer": "A. Les conteneurs nécessitent moins de ressources; C. Les conteneurs virtualisent l’OS, les VMs le matériel; D. L’isolation est plus forte avec les VMs; E. Les conteneurs partagent le noyau de l’OS hôte; F. Les conteneurs démarrent plus rapidement",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Les conteneurs sont plus légers, mais l’isolation est plus forte dans les VMs."
+  },
+  {
+    "id": 155,
+    "question": "Architectures de CPU dans le Cloud :",
+    "options": [
+      "A. x86-64 (Intel, AMD EPYC)",
+      "B. SPARC",
+      "C. ARM (Graviton, Ampere)",
+      "D. RISC-V",
+      "E. MIPS"
+    ],
+    "answer": "A. x86-64 (Intel, AMD EPYC); C. ARM (Graviton, Ampere); D. RISC-V",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "ARM et RISC-V gagnent du terrain pour leur efficacité. SPARC et MIPS sont en déclin."
+  },
+  {
+    "id": 156,
+    "question": "Qu’est-ce qu’un Dockerfile ? 10",
+    "options": [
+      "A. Fichier texte contenant les instructions pour créer une image conteneur",
+      "B. Fichier de sauvegarde",
+      "C. Journal des opérations",
+      "D. Fichier de configuration réseau"
+    ],
+    "answer": "A. Fichier texte contenant les instructions pour créer une image conteneur",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le Dockerfile est le script de construction d’une image (ex : ‘FROM‘, ‘RUN‘, ‘COPY‘...)."
+  },
+  {
+    "id": 157,
+    "question": "Fonctionnalités des extensions de virtualisation matérielle (VT-x, AMD- V) :",
+    "options": [
+      "A. Permettent à l’hyperviseur de fonctionner en root mode",
+      "B. Facilitent les interruptions et accès aux ressources pour l’hyperviseur",
+      "C. Permettent aux OS invités d’exécuter des instructions sensibles",
+      "D. Réduisent les techniques comme la traduction binaire",
+      "E. ´Eliminent toute surcharge de performance"
+    ],
+    "answer": "A. Permettent à l’hyperviseur de fonctionner en root mode; B. Facilitent les interruptions et accès aux ressources pour l’hyperviseur; C. Permettent aux OS invités d’exécuter des instructions sensibles; D. Réduisent les techniques comme la traduction binaire",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "hard",
+    "explanation": "Ces extensions accélèrent l’exécution de VMs mais n’éliminent pas toute surcharge (E est fausse)."
+  },
+  {
+    "id": 158,
+    "question": "Que signifie ”Serverless Computing” (FaaS) ?",
+    "options": [
+      "A. Le code s’exécute sans que le client gère le serveur",
+      "B. Il n’y a aucun serveur impliqué",
+      "C. Le code est sur le client",
+      "D. C’est un sous-type de IaaS"
+    ],
+    "answer": "A. Le code s’exécute sans que le client gère le serveur",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le fournisseur gère toute l’infrastructure, le client ne déploie que du code (ex : AWS Lambda)."
+  },
+  {
+    "id": 159,
+    "question": "Quel est le rôle du VMM (Virtual Machine Monitor) ?",
+    "options": [
+      "A. Surveiller uniquement la mémoire",
+      "B. Gérer les sauvegardes",
+      "C. Allouer les ressources physiques aux VMs",
+      "D. Assurer uniquement la sécurité"
+    ],
+    "answer": "C. Allouer les ressources physiques aux VMs",
+    "category": "Cloud Computing, Virtualisation et Conteneurs",
+    "difficulty": "easy",
+    "explanation": "Le VMM ou hyperviseur gère l’exécution des VMs et l’allocation des CPU, RAM, I/O. 11"
+  },
+  {
+    "id": 160,
+    "question": "Le modèle SaaS offre généralement :",
+    "options": [
+      "A. Une facturation à l’usage",
+      "B. Un contrôle total sur l’infrastructure",
+      "C. Une accessibilité via navigateur",
+      "D. Une personnalisation du code source",
+      "E. Une gestion automatique des mises à jour",
+      "F. Une dépendance aux API externes"
+    ],
+    "answer": "A. Une facturation à l’usage; C. Une accessibilité via navigateur; E. Une gestion automatique des mises à jour",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 161,
+    "question": "Les responsabilités du client en SaaS incluent :",
+    "options": [
+      "A. La sécurité physique",
+      "B. L’utilisation correcte de l’application",
+      "C. Le patch management",
+      "D. L’administration des utilisateurs",
+      "E. La maintenance des datacenters",
+      "F. L’accès aux journaux internes du système"
+    ],
+    "answer": "B. L’utilisation correcte de l’application; D. L’administration des utilisateurs",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 162,
+    "question": "Parmi les avantages du SaaS :",
+    "options": [
+      "A. Faible coût initial",
+      "B. Évolutivité immédiate",
+      "C. Personnalisation profonde de l’application",
+      "D. Accès multiplateforme",
+      "E. Dépendance à l’OS",
+      "F. Mises à jour centralisées"
+    ],
+    "answer": "A. Faible coût initial; B. Évolutivité immédiate; D. Accès multiplateforme; F. Mises à jour centralisées",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 163,
+    "question": "Le SaaS est particulièrement adapté pour :",
+    "options": [
+      "A. Les systèmes embarqués",
+      "B. Les applications collaboratives",
+      "C. Les ERP hébergés",
+      "D. Les bases de données critiques en local",
+      "E. Les CRM accessibles en ligne",
+      "F. Les systèmes temps-réel"
+    ],
+    "answer": "B. Les applications collaboratives; C. Les ERP hébergés; E. Les CRM accessibles en ligne",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 164,
+    "question": "Les défis du SaaS incluent :",
+    "options": [
+      "A. La gestion des versions locales",
+      "B. La perte de contrôle sur les données",
+      "C. La dépendance au fournisseur",
+      "D. L’accessibilité Internet obligatoire",
+      "E. L’intégration avec des systèmes legacy",
+      "F. La fragmentation des instances physiques"
+    ],
+    "answer": "B. La perte de contrôle sur les données; C. La dépendance au fournisseur; D. L’accessibilité Internet obligatoire; E. L’intégration avec des systèmes legacy",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 165,
+    "question": "Dans le SaaS, le fournisseur est responsable de :",
+    "options": [
+      "A. L’exécution de l’application",
+      "B. Le support matériel",
+      "C. La connectivité client",
+      "D. Le provisionnement des ressources",
+      "E. La configuration de l’interface utilisateur finale",
+      "F. Le réseau local du client"
+    ],
+    "answer": "A. L’exécution de l’application; B. Le support matériel; D. Le provisionnement des ressources",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 166,
+    "question": "Un exemple typique d’outil SaaS est :",
+    "options": [
+      "A. Google Docs",
+      "B. AWS EC2",
+      "C. Dropbox",
+      "D. Kubernetes",
+      "E. Gmail",
+      "F. VMware ESXi"
+    ],
+    "answer": "A. Google Docs; C. Dropbox; E. Gmail",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 167,
+    "question": "Les modèles de déploiement SaaS incluent :",
+    "options": [
+      "A. SaaS public",
+      "B. SaaS privé",
+      "C. SaaS hybride",
+      "D. SaaS communautaire",
+      "E. SaaS bare-metal",
+      "F. SaaS virtualisé"
+    ],
+    "answer": "A. SaaS public; B. SaaS privé; C. SaaS hybride; D. SaaS communautaire",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 168,
+    "question": "En SaaS, les modèles d’intégration sont souvent basés sur :",
+    "options": [
+      "A. API REST",
+      "B. Connexions FTP",
+      "C. Webhooks",
+      "D. Scripts locaux compilés",
+      "E. Connecteurs tiers",
+      "F. Protocole SNMP"
+    ],
+    "answer": "A. API REST; C. Webhooks; E. Connecteurs tiers",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 169,
+    "question": "Le multitenant permet :",
+    "options": [
+      "A. Une instance logicielle pour plusieurs clients",
+      "B. Une séparation logique des données",
+      "C. Une augmentation des coûts de licence",
+      "D. Une mutualisation des ressources",
+      "E. L’isolation réseau physique par client",
+      "F. Des services personnalisés par base de données"
+    ],
+    "answer": "A. Une instance logicielle pour plusieurs clients; B. Une séparation logique des données; D. Une mutualisation des ressources",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 170,
+    "question": "Le SLA en SaaS couvre souvent :",
+    "options": [
+      "A. Le taux de disponibilité",
+      "B. La vitesse réseau LAN",
+      "C. Les performances garanties",
+      "D. Le support technique",
+      "E. La vérification des backups physiques",
+      "F. Les temps de réponse des APIs"
+    ],
+    "answer": "A. Le taux de disponibilité; C. Les performances garanties; D. Le support technique; F. Les temps de réponse des APIs",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 171,
+    "question": "En SaaS, les mises à jour sont :",
+    "options": [
+      "A. Poussées automatiquement",
+      "B. Planifiées manuellement par l’utilisateur",
+      "C. Transparentes pour l’utilisateur",
+      "D. Souvent testées sur des canaux beta",
+      "E. Obligatoires",
+      "F. Publiées uniquement sur demande client"
+    ],
+    "answer": "A. Poussées automatiquement; C. Transparentes pour l’utilisateur; D. Souvent testées sur des canaux beta; E. Obligatoires",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 172,
+    "question": "Les coûts SaaS sont liés à :",
+    "options": [
+      "A. L’achat de licences matérielles",
+      "B. L’abonnement mensuel/annuel",
+      "C. Le nombre d’utilisateurs",
+      "D. L’utilisation des fonctions avancées",
+      "E. La bande passante consommée",
+      "F. La version de l’OS utilisée"
+    ],
+    "answer": "B. L’abonnement mensuel/annuel; C. Le nombre d’utilisateurs; D. L’utilisation des fonctions avancées",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 173,
+    "question": "Pour garantir la sécurité SaaS, on utilise :",
+    "options": [
+      "A. Le chiffrement des données au repos",
+      "B. L’authentification multifactorielle",
+      "C. Les VPN internes aux datacenters",
+      "D. Les rôles d’accès configurables",
+      "E. Les IDS personnalisés clients",
+      "F. Le contrôle d’accès basé sur les politiques"
+    ],
+    "answer": "A. Le chiffrement des données au repos; B. L’authentification multifactorielle; D. Les rôles d’accès configurables; F. Le contrôle d’accès basé sur les politiques",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 174,
+    "question": "Les outils pour le monitoring SaaS incluent :",
+    "options": [
+      "A. Datadog",
+      "B. Zabbix",
+      "C. Prometheus",
+      "D. Grafana",
+      "E. Azure Monitor",
+      "F. Wireshark"
+    ],
+    "answer": "A. Datadog; C. Prometheus; D. Grafana; E. Azure Monitor",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 175,
+    "question": "La gouvernance des données dans SaaS concerne :",
+    "options": [
+      "A. La localisation des données",
+      "B. La conformité RGPD",
+      "C. Le passage à l’échelle horizontal",
+      "D. Les politiques de rétention",
+      "E. La résilience physique des disques",
+      "F. L’anonymisation"
+    ],
+    "answer": "A. La localisation des données; B. La conformité RGPD; D. Les politiques de rétention; F. L’anonymisation",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 176,
+    "question": "Une solution SaaS modulaire est souvent :",
+    "options": [
+      "A. Personnalisable via des plugins",
+      "B. Scalable selon les modules activés",
+      "C. Compatible offline par défaut",
+      "D. Moins performante qu’une app locale",
+      "E. Suivie par une feuille de route fonctionnelle",
+      "F. Dépendante d’un middleware"
+    ],
+    "answer": "A. Personnalisable via des plugins; B. Scalable selon les modules activés; E. Suivie par une feuille de route fonctionnelle",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 177,
+    "question": "Le SaaS peut être intégré via :",
+    "options": [
+      "A. Zapier",
+      "B. IFTTT",
+      "C. Middleware iPaaS",
+      "D. Direct Access Ports",
+      "E. Tunnels SSH",
+      "F. Brokers API"
+    ],
+    "answer": "A. Zapier; B. IFTTT; C. Middleware iPaaS; F. Brokers API",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 178,
+    "question": "Une migration SaaS pose des questions de :",
+    "options": [
+      "A. Compatibilité des données",
+      "B. Sécurité des identifiants",
+      "C. Latence réseau",
+      "D. Formatage des disques",
+      "E. Accès aux données héritées",
+      "F. Dépendances logicielles"
+    ],
+    "answer": "A. Compatibilité des données; B. Sécurité des identifiants; C. Latence réseau; E. Accès aux données héritées",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 179,
+    "question": "Un SaaS peut proposer des SLA différenciés selon :",
+    "options": [
+      "A. Le niveau de souscription",
+      "B. Le pays de résidence",
+      "C. L’utilisation CPU du client",
+      "D. Le nombre de connexions simultanées",
+      "E. Le type de client (individuel/entreprise)",
+      "F. L’heure locale"
+    ],
+    "answer": "A. Le niveau de souscription; D. Le nombre de connexions simultanées; E. Le type de client (individuel/entreprise)",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 180,
+    "question": "Les API SaaS permettent :",
+    "options": [
+      "A. D’ajouter des fonctionnalités externes",
+      "B. De modifier l’interface de l’application",
+      "C. D’intégrer avec des outils tiers",
+      "D. De désactiver des composants critiques",
+      "E. De déclencher des actions automatisées",
+      "F. De contourner la sécurité par défaut"
+    ],
+    "answer": "A. D’ajouter des fonctionnalités externes; C. D’intégrer avec des outils tiers; E. De déclencher des actions automatisées",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 181,
+    "question": "Le SaaS respecte souvent des normes telles que :",
+    "options": [
+      "A. ISO/IEC 27001",
+      "B. GDPR",
+      "C. PCI-DSS",
+      "D. ISO 9001",
+      "E. HIPAA (pour santé)",
+      "F. BIOS/UEFI"
+    ],
+    "answer": "A. ISO/IEC 27001; B. GDPR; C. PCI-DSS; E. HIPAA (pour santé)",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 182,
+    "question": "Les indicateurs clés (KPIs) pour SaaS incluent :",
+    "options": [
+      "A. Le taux de churn",
+      "B. L’ARPU (revenu moyen par utilisateur)",
+      "C. Le taux d’utilisation CPU du serveur",
+      "D. Le nombre de requêtes API",
+      "E. Le taux d’adoption des fonctionnalités",
+      "F. L’espace disque utilisé sur le serveur local"
+    ],
+    "answer": "A. Le taux de churn; B. L’ARPU (revenu moyen par utilisateur); D. Le nombre de requêtes API; E. Le taux d’adoption des fonctionnalités",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 183,
+    "question": "Les inconvénients potentiels du SaaS comprennent :",
+    "options": [
+      "A. La dépendance à Internet",
+      "B. La personnalisation limitée",
+      "C. Le coût initial élevé",
+      "D. Les interruptions planifiées par le fournisseur",
+      "E. La gestion de la mise à jour manuelle",
+      "F. L’exposition potentielle des données"
+    ],
+    "answer": "A. La dépendance à Internet; B. La personnalisation limitée; D. Les interruptions planifiées par le fournisseur; F. L’exposition potentielle des données",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 184,
+    "question": "Un bon fournisseur SaaS propose :",
+    "options": [
+      "A. Un uptime supérieur à 99,9 %",
+      "B. Une documentation API complète",
+      "C. L'accès root aux serveurs",
+      "D. Des outils de reporting",
+      "E. Des tests de charge côté client",
+      "F. Un support SLA défini"
+    ],
+    "answer": "A. Un uptime supérieur à 99,9 %; B. Une documentation API complète; D. Des outils de reporting; F. Un support SLA défini",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 185,
+    "question": "Dans le SaaS, la gestion des utilisateurs inclut souvent :",
+    "options": [
+      "A. L’intégration SSO",
+      "B. Le provisioning automatisé",
+      "C. La gestion de rôles",
+      "D. L’édition du schéma de base de données",
+      "E. La connexion multi-facteurs",
+      "F. La suppression directe de comptes via API"
+    ],
+    "answer": "A. L’intégration SSO; B. Le provisioning automatisé; C. La gestion de rôles; E. La connexion multi-facteurs",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 186,
+    "question": "Pour évaluer un fournisseur SaaS, on examine :",
+    "options": [
+      "A. La localisation des serveurs",
+      "B. Les capacités d’export des données",
+      "C. Le type de conteneur utilisé",
+      "D. La portabilité des données",
+      "E. La scalabilité verticale uniquement",
+      "F. La gouvernance des accès"
+    ],
+    "answer": "A. La localisation des serveurs; B. Les capacités d’export des données; D. La portabilité des données; F. La gouvernance des accès",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 187,
+    "question": "L’adoption du SaaS dans les entreprises est motivée par :",
+    "options": [
+      "A. La simplicité de déploiement",
+      "B. L’externalisation de la maintenance",
+      "C. La dépendance à un fournisseur unique",
+      "D. Le coût réduit de possession (TCO)",
+      "E. La configuration personnalisée au niveau matériel",
+      "F. La réduction de l’empreinte locale"
+    ],
+    "answer": "A. La simplicité de déploiement; B. L’externalisation de la maintenance; D. Le coût réduit de possession (TCO); F. La réduction de l’empreinte locale",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 188,
+    "question": "La résilience d’un SaaS dépend de :",
+    "options": [
+      "A. La redondance des services",
+      "B. Le clustering des bases de données",
+      "C. L’équilibrage de charge",
+      "D. Le stockage local du client",
+      "E. La disponibilité multirégions",
+      "F. L’accès à la console BIOS"
+    ],
+    "answer": "A. La redondance des services; B. Le clustering des bases de données; C. L’équilibrage de charge; E. La disponibilité multirégions",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 189,
+    "question": "Les méthodes de sécurisation SaaS incluent :",
+    "options": [
+      "A. Le chiffrement TLS",
+      "B. Les ACLs par utilisateur",
+      "C. La sauvegarde cryptée",
+      "D. Le blocage d’IP par liste blanche",
+      "E. La compilation en code machine natif",
+      "F. L’authentification par certificat"
+    ],
+    "answer": "A. Le chiffrement TLS; B. Les ACLs par utilisateur; C. La sauvegarde cryptée; D. Le blocage d’IP par liste blanche; F. L’authentification par certificat",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 190,
+    "question": "Un CRM SaaS tel que Salesforce offre :",
+    "options": [
+      "A. Une base de données intégrée",
+      "B. Des workflows automatisés",
+      "C. Une compilation locale des requêtes",
+      "D. Des tableaux de bord",
+      "E. Un accès via API",
+      "F. La gestion native du système de fichiers"
+    ],
+    "answer": "A. Une base de données intégrée; B. Des workflows automatisés; D. Des tableaux de bord; E. Un accès via API",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 191,
+    "question": "Le SaaS est particulièrement pertinent dans :",
+    "options": [
+      "A. La bureautique collaborative",
+      "B. Les outils de BI",
+      "C. Le déploiement de drivers",
+      "D. La gestion de projets",
+      "E. Les plateformes e-learning",
+      "F. Le traitement temps réel embarqué"
+    ],
+    "answer": "A. La bureautique collaborative; B. Les outils de BI; D. La gestion de projets; E. Les plateformes e-learning",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 192,
+    "question": "Le monitoring d’un SaaS doit inclure :",
+    "options": [
+      "A. L’usage des fonctionnalités",
+      "B. Le taux de disponibilité",
+      "C. La température du CPU client",
+      "D. Le nombre de tickets de support",
+      "E. La bande passante consommée",
+      "F. L’empreinte carbone de l’application"
+    ],
+    "answer": "A. L’usage des fonctionnalités; B. Le taux de disponibilité; D. Le nombre de tickets de support; E. La bande passante consommée",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 193,
+    "question": "Le SaaS diffère du PaaS en ce que :",
+    "options": [
+      "A. Il ne nécessite pas de déploiement applicatif par le client",
+      "B. Il n’offre pas d’environnement de développement",
+      "C. Il est souvent clé en main",
+      "D. Il impose une configuration matérielle spécifique",
+      "E. Il masque toute la couche middleware",
+      "F. Il permet de modifier les conteneurs directement"
+    ],
+    "answer": "A. Il ne nécessite pas de déploiement applicatif par le client; B. Il n’offre pas d’environnement de développement; C. Il est souvent clé en main; E. Il masque toute la couche middleware",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 194,
+    "question": "Les bonnes pratiques d’adoption SaaS comprennent :",
+    "options": [
+      "A. Le shadow IT",
+      "B. L’analyse des SLA",
+      "C. Le test de charge avant souscription",
+      "D. La gestion des licences utilisateurs",
+      "E. L’audit de sécurité avant intégration",
+      "F. L’ajout de serveurs physiques sur site"
+    ],
+    "answer": "B. L’analyse des SLA; C. Le test de charge avant souscription; D. La gestion des licences utilisateurs; E. L’audit de sécurité avant intégration",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 195,
+    "question": "Un SaaS de qualité propose souvent :",
+    "options": [
+      "A. Des environnements de test (sandbox)",
+      "B. Une interface responsive",
+      "C. Des scripts shell personnalisables",
+      "D. Des intégrations Marketplace",
+      "E. Un module AI/ML optionnel",
+      "F. Un VPN dédié pour chaque utilisateur"
+    ],
+    "answer": "A. Des environnements de test (sandbox); B. Une interface responsive; D. Des intégrations Marketplace; E. Un module AI/ML optionnel",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 196,
+    "question": "Les outils pour auditer un SaaS incluent :",
+    "options": [
+      "A. Cloud Security Alliance STAR",
+      "B. ISO 27017",
+      "C. OWASP SaaS Top 10",
+      "D. PCI Cloud Guidelines",
+      "E. GitHub Copilot",
+      "F. SOC 2"
+    ],
+    "answer": "A. Cloud Security Alliance STAR; B. ISO 27017; C. OWASP SaaS Top 10; D. PCI Cloud Guidelines; F. SOC 2",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 197,
+    "question": "Une attaque fréquente contre les apps SaaS :",
+    "options": [
+      "A. Injection SQL",
+      "B. Phishing",
+      "C. Reverse engineering matériel",
+      "D. Attaque XSS",
+      "E. DoS applicatif",
+      "F. Brute force login"
+    ],
+    "answer": "A. Injection SQL; B. Phishing; D. Attaque XSS; E. DoS applicatif; F. Brute force login",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 198,
+    "question": "Un bon SaaS offre des options d’export :",
+    "options": [
+      "A. Vers formats ouverts (CSV, JSON)",
+      "B. Via API",
+      "C. En fichiers binaires chiffrés",
+      "D. Par email automatique",
+      "E. Vers stockage cloud tiers",
+      "F. En base Oracle uniquement"
+    ],
+    "answer": "A. Vers formats ouverts (CSV, JSON); B. Via API; D. Par email automatique; E. Vers stockage cloud tiers",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  },
+  {
+    "id": 199,
+    "question": "L’évolution du SaaS inclut :",
+    "options": [
+      "A. Le SaaS low-code/no-code",
+      "B. Le SaaS verticalisé (par secteur)",
+      "C. Le SaaS serverless",
+      "D. Le SaaS autonome basé IA",
+      "E. Le SaaS sur disque dur local",
+      "F. Le SaaS avec edge computing"
+    ],
+    "answer": "A. Le SaaS low-code/no-code; B. Le SaaS verticalisé (par secteur); C. Le SaaS serverless; D. Le SaaS autonome basé IA; F. Le SaaS avec edge computing",
+    "category": "Software as a Service (SaaS)",
+    "difficulty": "hard",
+    "explanation": ""
+  }
+]
