@@ -27,40 +27,24 @@ model User {
   name         String?
   role         Role      @default(USER)
   createdAt    DateTime  @default(now())
-  updatedAt    DateTime  @updatedAt
+  updatedAt   DateTime   @updatedAt
   attempts     Attempt[]
 
   @@index([createdAt])
 }
 
-model Qcm {
-  id          String     @id @default(cuid())
-  slug        String     @unique
-  title       String
-  description String?
-  category    String?
-  difficulty  Difficulty @default(MEDIUM)
-  durationSec Int?
-  published   Boolean    @default(false)
-  createdAt   DateTime   @default(now())
-  updatedAt   DateTime   @updatedAt
-  questions   Question[]
-  attempts    Attempt[]
-
-  @@index([slug])
-  @@index([published])
-}
-
 model Question {
-  id          String   @id @default(cuid())
-  qcmId       String
+  id          String     @id @default(cuid())
+  legacyId    Int        @unique
   text        String
-  order       Int
+  category    String
+  difficulty  Difficulty
   explanation String?
-  qcm         Qcm      @relation(fields: [qcmId], references: [id], onDelete: Cascade)
+  createdAt   DateTime   @default(now())
   choices     Choice[]
 
-  @@index([qcmId])
+  @@index([category])
+  @@index([difficulty])
 }
 
 model Choice {
@@ -77,16 +61,16 @@ model Choice {
 model Attempt {
   id             String   @id @default(cuid())
   userId         String
-  qcmId          String
   score          Int
+  scoreOn20      Float
   totalQuestions Int
   correctCount   Int
+  incorrectCount Int
+  filters        Json
   answers        Json
   startedAt      DateTime
   finishedAt     DateTime @default(now())
   user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  qcm            Qcm      @relation(fields: [qcmId], references: [id], onDelete: Cascade)
 
-  @@index([userId, qcmId])
-  @@index([finishedAt])
+  @@index([userId, finishedAt])
 }
