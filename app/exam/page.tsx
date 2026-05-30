@@ -124,7 +124,7 @@ export default function ExamPage() {
         <div className="rounded-2xl border border-border bg-card p-8 text-center">
           <p>Aucune question ne correspond aux filtres.</p>
           <Link href="/" className="mt-4 inline-block underline">
-            Retour à l'accueil
+            Retour à l accueil
           </Link>
         </div>
       </main>

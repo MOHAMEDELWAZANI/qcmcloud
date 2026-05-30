@@ -46,7 +46,7 @@ export default function ResultPage() {
     return (
       <main className="flex min-h-screen items-center justify-center bg-background">
         <Link href="/" className="underline">
-          Aucun résultat — retour à l'accueil
+          Aucun résultat — retour à l accueil
         </Link>
       </main>
     );

@@ -50,7 +50,7 @@ export default function HistoryPage() {
           {loading && <p className="text-muted-foreground">Chargement…</p>}
           {!loading && attempts.length === 0 && (
             <div className="rounded-2xl border border-border bg-card p-8 text-center">
-              <p>Aucune tentative pour l'instant.</p>
+              <p>Aucune tentative pour l instant.</p>
               <Link href="/" className="mt-4 inline-block underline">
                 Lancer un examen
               </Link>
