@@ -14,44 +14,71 @@ export async function POST(req: Request) {
         { status: 400 }
       );
     }
-    const { qcmId, startedAt, answers } = parsed.data;
+    const { startedAt, filters, answers } = parsed.data;
 
-    // ⚠️ On RECHARGE depuis la DB — jamais confiance au client
-    const qcm = await prisma.qcm.findUnique({
-      where: { id: qcmId },
-      include: { questions: { include: { choices: true } } },
+    // Recharger les questions et leurs bonnes reponses cote serveur (jamais confiance au client)
+    const questionIds = answers.map((a) => a.questionId);
+    const questions = await prisma.question.findMany({
+      where: { id: { in: questionIds } },
+      include: { choices: true },
     });
-    if (!qcm) return NextResponse.json({ error: "QCM not found" }, { status: 404 });
 
-    // Map des bonnes réponses : questionId -> choiceId correct
-    const correctMap = new Map<string, string>();
-    for (const q of qcm.questions) {
-      const correct = q.choices.find((c) => c.isCorrect);
-      if (correct) correctMap.set(q.id, correct.id);
+    if (questions.length !== answers.length) {
+      return NextResponse.json(
+        { error: "Some questions were not found" },
+        { status: 400 }
+      );
     }
 
+    // Calcul du score
     let correctCount = 0;
-    const correction: { questionId: string; correctChoiceId: string }[] = [];
-    for (const q of qcm.questions) {
-      const submitted = answers.find((a) => a.questionId === q.id);
-      const correctId = correctMap.get(q.id);
-      if (submitted && correctId && submitted.choiceId === correctId) {
-        correctCount++;
-      }
-      if (correctId) correction.push({ questionId: q.id, correctChoiceId: correctId });
+    const correction: {
+      questionId: string;
+      correctChoiceIds: string[];
+      selectedChoiceIds: string[];
+      isCorrect: boolean;
+    }[] = [];
+
+    for (const ans of answers) {
+      const q = questions.find((x) => x.id === ans.questionId);
+      if (!q) continue;
+
+      const correctIds = q.choices.filter((c) => c.isCorrect).map((c) => c.id);
+      const selected = [...ans.selectedChoiceIds].sort();
+      const correct = [...correctIds].sort();
+
+      // Toutes les bonnes reponses cochees ET aucune mauvaise = correct
+      const isCorrect =
+        selected.length === correct.length &&
+        selected.every((id, i) => id === correct[i]);
+
+      if (isCorrect) correctCount++;
+
+      correction.push({
+        questionId: q.id,
+        correctChoiceIds: correctIds,
+        selectedChoiceIds: ans.selectedChoiceIds,
+        isCorrect,
+      });
     }
 
-    const totalQuestions = qcm.questions.length;
-    const score = totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0;
+    const totalQuestions = answers.length;
+    const incorrectCount = totalQuestions - correctCount;
+    const score = totalQuestions > 0
+      ? Math.round((correctCount / totalQuestions) * 100)
+      : 0;
+    const scoreOn20 = Math.round((score / 100) * 20 * 100) / 100;
 
     const attempt = await prisma.attempt.create({
       data: {
         userId: user.id,
-        qcmId: qcm.id,
         score,
-        correctCount,
+        scoreOn20,
         totalQuestions,
-        answers: answers,
+        correctCount,
+        incorrectCount,
+        filters,
+        answers,
         startedAt: new Date(startedAt),
       },
     });
@@ -59,7 +86,9 @@ export async function POST(req: Request) {
     return NextResponse.json({
       attemptId: attempt.id,
       score,
+      scoreOn20,
       correctCount,
+      incorrectCount,
       totalQuestions,
       correction,
     });

@@ -12,10 +12,13 @@ export async function GET() {
       select: {
         id: true,
         score: true,
+        scoreOn20: true,
         correctCount: true,
+        incorrectCount: true,
         totalQuestions: true,
+        startedAt: true,
         finishedAt: true,
-        qcm: { select: { slug: true, title: true } },
+        filters: true,
       },
     });
     return NextResponse.json(attempts);

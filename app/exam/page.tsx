@@ -1,94 +1,145 @@
 "use client";
 
+import { useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight, Flag, Home } from "lucide-react";
-
-import { ProgressBar } from "@/components/ProgressBar";
-import { QuestionCard } from "@/components/QuestionCard";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { useExamSession } from "@/hooks/useExamSession";
+import { ProgressBar } from "@/components/ProgressBar";
+
+type ApiChoice = { id: string; text: string; order: number };
+type ApiQuestion = {
+  id: string;
+  legacyId: number;
+  text: string;
+  category: string;
+  difficulty: "EASY" | "MEDIUM" | "HARD";
+  explanation: string | null;
+  choices: ApiChoice[];
+};
+
+const MAX = 40;
+
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = a[i] as T;
+    a[i] = a[j] as T;
+    a[j] = tmp;
+  }
+  return a;
+}
 
 export default function ExamPage() {
   const router = useRouter();
-  const {
-    session,
-    ready,
-    currentQuestion,
-    answeredCount,
-    updateAnswer,
-    goToNext,
-    goToPrevious,
-    completeExam
-  } = useExamSession();
+  const params = useSearchParams();
+  const category = params.get("category") ?? "all";
+  const difficulty = params.get("difficulty") ?? "all";
 
-  const handleSubmit = () => {
-    if (!session) {
-      return;
-    }
+  const [loading, setLoading] = useState(true);
+  const [submitting, setSubmitting] = useState(false);
+  const [questions, setQuestions] = useState<ApiQuestion[]>([]);
+  const [answers, setAnswers] = useState<Record<string, string[]>>({});
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [startedAt] = useState(() => new Date().toISOString());
 
-    const shouldSubmit = window.confirm("Voulez-vous vraiment terminer l'examen ?");
+  useEffect(() => {
+    const qs = new URLSearchParams();
+    if (category !== "all") qs.set("category", category);
+    if (difficulty !== "all") qs.set("difficulty", difficulty);
 
-    if (!shouldSubmit) {
-      return;
-    }
+    fetch(`/api/questions?${qs.toString()}`)
+      .then((r) => r.json())
+      .then((all: ApiQuestion[]) => {
+        const picked = shuffle(all)
+          .slice(0, MAX)
+          .map((q) => ({ ...q, choices: shuffle(q.choices) }));
+        setQuestions(picked);
+        setLoading(false);
+      });
+  }, [category, difficulty]);
 
-    const result = completeExam();
+  const total = questions.length;
+  const current: ApiQuestion | undefined = questions[currentIndex];
+  const selectedIds = current ? answers[current.id] ?? [] : [];
 
-    if (result) {
-      router.push("/result");
-    }
+  const toggleChoice = (choiceId: string) => {
+    if (!current) return;
+    const currentId = current.id;
+    setAnswers((prev) => {
+      const cur = prev[currentId] ?? [];
+      const next = cur.includes(choiceId)
+        ? cur.filter((id) => id !== choiceId)
+        : [...cur, choiceId];
+      return { ...prev, [currentId]: next };
+    });
   };
 
-  if (!ready) {
+  const submit = async () => {
+    if (!confirm("Voulez-vous vraiment terminer l'examen ?")) return;
+    setSubmitting(true);
+
+    const payload = {
+      startedAt,
+      filters: {
+        category,
+        difficulty: difficulty as "all" | "easy" | "medium" | "hard",
+        categorySearch: "",
+      },
+      answers: questions.map((q) => ({
+        questionId: q.id,
+        selectedChoiceIds: answers[q.id] ?? [],
+      })),
+    };
+
+    const res = await fetch("/api/attempts", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+
+    if (!res.ok) {
+      alert("Erreur lors de la soumission");
+      setSubmitting(false);
+      return;
+    }
+
+    const data = await res.json();
+    router.push(`/result?attemptId=${data.attemptId}`);
+  };
+
+  if (loading) {
     return (
-      <main className="min-h-screen bg-background">
-        <div className="mx-auto flex min-h-screen max-w-4xl items-center justify-center px-4">
-          <p className="text-sm text-muted-foreground">Chargement de la session…</p>
-        </div>
+      <main className="flex min-h-screen items-center justify-center bg-background">
+        <p className="text-muted-foreground">Chargement des questions…</p>
       </main>
     );
   }
 
-  if (!session || !currentQuestion) {
+  // Guard unique : à partir d'ici, current est garanti défini
+  if (total === 0 || !current) {
     return (
-      <main className="min-h-screen bg-background">
-        <div className="mx-auto flex min-h-screen max-w-3xl flex-col items-center justify-center gap-6 px-4 text-center">
-          <div className="rounded-2xl border border-border bg-card p-8 shadow-subtle">
-            <p className="text-sm text-muted-foreground">Aucune session active</p>
-            <h1 className="mt-2 text-2xl font-semibold tracking-normal text-foreground">
-              Lancez un nouvel examen pour commencer.
-            </h1>
-            <Link
-              href="/"
-              className="mt-6 inline-flex h-11 items-center gap-2 rounded-lg bg-foreground px-5 text-sm font-medium text-background"
-            >
-              <Home className="h-4 w-4" />
-              Retour à l’accueil
-            </Link>
-          </div>
+      <main className="flex min-h-screen items-center justify-center bg-background">
+        <div className="rounded-2xl border border-border bg-card p-8 text-center">
+          <p>Aucune question ne correspond aux filtres.</p>
+          <Link href="/" className="mt-4 inline-block underline">
+            Retour à l'accueil
+          </Link>
         </div>
       </main>
     );
   }
-
-  const selectedOptions = session.answers[String(currentQuestion.id)]?.selectedOptions ?? [];
-  const isLastQuestion = session.currentIndex === session.totalQuestions - 1;
 
   return (
     <main className="min-h-screen bg-background">
       <div className="mx-auto flex min-h-screen w-full max-w-5xl flex-col px-4 py-6 sm:px-6 lg:px-8">
-        <header className="flex items-center justify-between gap-4 border-b border-border pb-5">
-          <div>
-            <p className="text-sm font-medium text-muted-foreground">Session en cours</p>
-            <h1 className="mt-1 text-2xl font-semibold tracking-normal text-foreground">
-              Examen QCM
-            </h1>
-          </div>
+        <header className="flex items-center justify-between border-b border-border pb-5">
+          <h1 className="text-2xl font-semibold">Examen QCM</h1>
           <div className="flex items-center gap-3">
             <Link
               href="/"
-              className="inline-flex h-10 items-center gap-2 rounded-lg border border-border bg-card px-4 text-sm font-medium text-foreground shadow-subtle transition-colors hover:bg-muted"
+              className="inline-flex h-10 items-center gap-2 rounded-lg border border-border bg-card px-4 text-sm"
             >
               <Home className="h-4 w-4" />
               Accueil
@@ -98,68 +149,78 @@ export default function ExamPage() {
         </header>
 
         <section className="space-y-6 py-8">
-          <div className="rounded-2xl border border-border bg-card p-6 shadow-subtle">
-            <ProgressBar value={session.currentIndex + 1} total={session.totalQuestions} />
-            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-sm text-muted-foreground">
-              <p>
-                Question {session.currentIndex + 1} sur {session.totalQuestions}
-              </p>
-              <p>
-                {answeredCount} réponse{answeredCount > 1 ? "s" : ""} enregistrée
-                {answeredCount > 1 ? "s" : ""}
-              </p>
-            </div>
+          <div className="rounded-2xl border border-border bg-card p-6">
+            <ProgressBar value={currentIndex + 1} total={total} />
+            <p className="mt-4 text-sm text-muted-foreground">
+              Question {currentIndex + 1} sur {total}
+            </p>
           </div>
 
-          <QuestionCard
-            question={currentQuestion}
-            index={session.currentIndex}
-            total={session.totalQuestions}
-            selectedOptions={selectedOptions}
-            onAnswerChange={(nextSelection) => updateAnswer(currentQuestion.id, nextSelection)}
-          />
+          <article className="rounded-2xl border border-border bg-card p-6 sm:p-8">
+            <div className="flex flex-wrap gap-2 text-xs">
+              <span className="rounded-full border border-border bg-background px-2.5 py-1">
+                {current.category}
+              </span>
+              <span className="rounded-full border border-border bg-background px-2.5 py-1">
+                {current.difficulty}
+              </span>
+            </div>
+            <h2 className="mt-6 text-xl font-semibold leading-8 text-foreground sm:text-2xl">
+              {current.text}
+            </h2>
+            <div className="mt-8 space-y-3">
+              {current.choices.map((c) => (
+                <label
+                  key={c.id}
+                  className={`flex cursor-pointer items-center gap-3 rounded-lg border px-4 py-3 ${
+                    selectedIds.includes(c.id)
+                      ? "border-accent bg-accent/10"
+                      : "border-border bg-background"
+                  }`}
+                >
+                  <input
+                    type="checkbox"
+                    checked={selectedIds.includes(c.id)}
+                    onChange={() => toggleChoice(c.id)}
+                    className="h-4 w-4"
+                  />
+                  <span className="text-sm">{c.text}</span>
+                </label>
+              ))}
+            </div>
+          </article>
         </section>
 
-        <footer className="mt-auto flex flex-col gap-3 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <footer className="mt-auto flex flex-col gap-3 border-t border-border pt-6 sm:flex-row sm:justify-between">
           <button
             type="button"
-            onClick={goToPrevious}
-            disabled={session.currentIndex === 0}
-            className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-border bg-card px-5 text-sm font-medium text-foreground shadow-subtle transition-colors hover:bg-muted disabled:cursor-not-allowed disabled:opacity-50"
+            onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+            disabled={currentIndex === 0}
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-border bg-card px-5 text-sm disabled:opacity-50"
           >
             <ChevronLeft className="h-4 w-4" />
             Précédent
           </button>
 
-          <div className="flex flex-col gap-3 sm:flex-row">
+          <div className="flex gap-3">
             <button
               type="button"
-              onClick={handleSubmit}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-border bg-card px-5 text-sm font-medium text-foreground shadow-subtle transition-colors hover:bg-muted"
+              onClick={submit}
+              disabled={submitting}
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-border bg-card px-5 text-sm disabled:opacity-50"
             >
               <Flag className="h-4 w-4" />
-              Terminer l’examen
+              {submitting ? "Envoi..." : "Terminer"}
             </button>
-
-            {!isLastQuestion ? (
-              <button
-                type="button"
-                onClick={goToNext}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-92"
-              >
-                Suivant
-                <ChevronRight className="h-4 w-4" />
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={handleSubmit}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-92"
-              >
-                Soumettre
-                <ChevronRight className="h-4 w-4" />
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => setCurrentIndex((i) => Math.min(total - 1, i + 1))}
+              disabled={currentIndex === total - 1}
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-foreground px-5 text-sm text-background disabled:opacity-50"
+            >
+              Suivant
+              <ChevronRight className="h-4 w-4" />
+            </button>
           </div>
         </footer>
       </div>

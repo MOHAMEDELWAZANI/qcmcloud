@@ -1,12 +1,31 @@
-import { PrismaClient } from "@prisma/client";
+import { PrismaClient, Difficulty } from "@prisma/client";
 import bcrypt from "bcryptjs";
+import fs from "node:fs";
+import path from "node:path";
 
 const prisma = new PrismaClient();
 
+interface RawQuestion {
+  id: number;
+  question: string;
+  options: string[];
+  answer: string;
+  category: string;
+  difficulty: "easy" | "medium" | "hard";
+  explanation: string;
+}
+
+function parseCorrectAnswers(answer: string): string[] {
+  return answer.split(";").map((s) => s.trim()).filter(Boolean);
+}
+
+function toDifficulty(d: string): Difficulty {
+  return d === "easy" ? "EASY" : d === "hard" ? "HARD" : "MEDIUM";
+}
+
 async function main() {
-  // Admin de test
   const passwordHash = await bcrypt.hash("Admin1234!", 10);
-  const admin = await prisma.user.upsert({
+  await prisma.user.upsert({
     where: { email: "admin@qcm.local" },
     update: {},
     create: {
@@ -16,53 +35,58 @@ async function main() {
       role: "ADMIN",
     },
   });
-  console.log("Admin créé:", admin.email);
+  console.log("Admin cree : admin@qcm.local / Admin1234!");
 
-  // Un QCM d'exemple
-  const qcm = await prisma.qcm.upsert({
-    where: { slug: "javascript-basics" },
-    update: {},
-    create: {
-      slug: "javascript-basics",
-      title: "Bases de JavaScript",
-      description: "QCM d'introduction à JavaScript",
-      category: "Web",
-      difficulty: "EASY",
-      durationSec: 300,
-      published: true,
-      questions: {
-        create: [
-          {
-            text: "Quel mot-clé déclare une constante en JavaScript ?",
-            order: 1,
-            explanation: "const est introduit en ES6.",
-            choices: {
-              create: [
-                { text: "var", isCorrect: false, order: 1 },
-                { text: "let", isCorrect: false, order: 2 },
-                { text: "const", isCorrect: true, order: 3 },
-                { text: "final", isCorrect: false, order: 4 },
-              ],
-            },
-          },
-          {
-            text: "typeof null renvoie ?",
-            order: 2,
-            explanation: "Bug historique conservé pour rétrocompatibilité.",
-            choices: {
-              create: [
-                { text: '"null"', isCorrect: false, order: 1 },
-                { text: '"object"', isCorrect: true, order: 2 },
-                { text: '"undefined"', isCorrect: false, order: 3 },
-                { text: '"number"', isCorrect: false, order: 4 },
-              ],
-            },
-          },
-        ],
+  const filePath = path.join(process.cwd(), "data", "questions.json");
+  const raw = fs.readFileSync(filePath, "utf-8");
+  const questions = JSON.parse(raw) as RawQuestion[];
+  console.log(`-> ${questions.length} questions trouvees dans data/questions.json`);
+
+  let inserted = 0;
+  let skipped = 0;
+
+  for (const q of questions) {
+    const correctAnswers = parseCorrectAnswers(q.answer);
+
+    const existing = await prisma.question.findUnique({
+      where: { legacyId: q.id },
+    });
+    if (existing) {
+      skipped++;
+      continue;
+    }
+
+    await prisma.question.create({
+      data: {
+        legacyId: q.id,
+        text: q.question,
+        category: q.category,
+        difficulty: toDifficulty(q.difficulty),
+        explanation: q.explanation || null,
+        choices: {
+          create: q.options.map((opt, index) => ({
+            text: opt,
+            isCorrect: correctAnswers.includes(opt),
+            order: index,
+          })),
+        },
       },
-    },
-  });
-  console.log("QCM créé:", qcm.slug);
+    });
+    inserted++;
+  }
+
+  console.log(`${inserted} questions inserees, ${skipped} deja presentes`);
+
+  const allQ = await prisma.question.findMany({ include: { choices: true } });
+  const broken = allQ.filter((q) => !q.choices.some((c) => c.isCorrect));
+  if (broken.length > 0) {
+    console.warn(`${broken.length} questions n'ont AUCUNE reponse correcte :`);
+    broken.slice(0, 5).forEach((q) =>
+      console.warn(`   - legacyId=${q.legacyId} : "${q.text.slice(0, 60)}..."`)
+    );
+  } else {
+    console.log("Toutes les questions ont au moins une reponse correcte");
+  }
 }
 
 main()

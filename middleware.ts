@@ -1,23 +1,22 @@
 import { auth } from "@/auth";
 import { NextResponse } from "next/server";
 
+const PUBLIC_PATHS = ["/login", "/register"];
+
 export default auth((req) => {
   const { nextUrl } = req;
   const isLoggedIn = !!req.auth;
-  const role = req.auth?.user?.role;
+  const isPublic = PUBLIC_PATHS.some((p) => nextUrl.pathname.startsWith(p));
 
-  if (nextUrl.pathname.startsWith("/admin")) {
-    if (!isLoggedIn) {
-      return NextResponse.redirect(new URL("/login", nextUrl));
-    }
-    if (role !== "ADMIN") {
-      return NextResponse.redirect(new URL("/", nextUrl));
-    }
+  if (!isPublic && !isLoggedIn) {
+    const url = new URL("/login", nextUrl);
+    url.searchParams.set("callbackUrl", nextUrl.pathname);
+    return NextResponse.redirect(url);
   }
 
   return NextResponse.next();
 });
 
 export const config = {
-  matcher: ["/admin/:path*"],
+  matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
 };
