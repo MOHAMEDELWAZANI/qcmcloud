@@ -1,22 +1,10 @@
-import { auth } from "@/auth";
-import { NextResponse } from "next/server";
+// middleware.ts
+import NextAuth from "next-auth";
+import { authConfig } from "./auth.config";
 
-const PUBLIC_PATHS = ["/login", "/register"];
-
-export default auth((req) => {
-  const { nextUrl } = req;
-  const isLoggedIn = !!req.auth;
-  const isPublic = PUBLIC_PATHS.some((p) => nextUrl.pathname.startsWith(p));
-
-  if (!isPublic && !isLoggedIn) {
-    const url = new URL("/login", nextUrl);
-    url.searchParams.set("callbackUrl", nextUrl.pathname);
-    return NextResponse.redirect(url);
-  }
-
-  return NextResponse.next();
-});
+export default NextAuth(authConfig).auth;
 
 export const config = {
+  // Optionnel : ajuste ce tableau selon les routes que tu souhaites protéger
   matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
 };
