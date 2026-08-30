@@ -5,6 +5,8 @@ import { authConfig } from "./auth.config";
 export default NextAuth(authConfig).auth;
 
 export const config = {
-  // Optionnel : ajuste ce tableau selon les routes que tu souhaites protéger
-  matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
+  // Toutes les pages sauf les routes API, les assets Next et les fichiers statiques.
+  matcher: [
+    "/((?!api|_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)",
+  ],
 };
